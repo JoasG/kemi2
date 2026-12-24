@@ -1,0 +1,2841 @@
+<!doctype html>
+<html lang="sv">
+<meta charset="utf-8">
+<title>Genetik | Studieportalen</title>
+<script defer src="../main.js"></script>
+<template id="topic" data-start="bio-home">
+<!-- 1. Meny -->
+<div id="bio-nav" hidden>
+<div class="navgroup">Biologi · Genetik</div>
+<a class="navlink" href="#bio-home">Tankekarta</a>
+<a class="navlink" href="#bio-quiz">Quiz · 51 frågor</a>
+<div class="navgroup">D1–D3 · Cellen och DNA</div>
+<a class="navlink" href="#bio-cell"><span class="num">01</span>Cellen och dess delar<span class="check" data-check="bio-cell"></span></a>
+<a class="navlink" href="#bio-dna"><span class="num">02</span>DNA och gener<span class="check" data-check="bio-dna"></span></a>
+<a class="navlink" href="#bio-baser"><span class="num">03</span>DNA:s byggstenar<span class="check" data-check="bio-baser"></span></a>
+<a class="navlink" href="#bio-kromatin"><span class="num">04</span>Kromosomer och histoner<span class="check" data-check="bio-kromatin"></span></a>
+<a class="navlink" href="#bio-protein"><span class="num">05</span>Aminosyror och proteiner<span class="check" data-check="bio-protein"></span></a>
+<a class="navlink" href="#bio-rna"><span class="num">06</span>Tre sorters RNA<span class="check" data-check="bio-rna"></span></a>
+<a class="navlink" href="#bio-replikation"><span class="num">07</span>Replikation<span class="check" data-check="bio-replikation"></span></a>
+<div class="navgroup">D4 · Proteinsyntesen</div>
+<a class="navlink" href="#bio-transkription"><span class="num">08</span>Transkription<span class="check" data-check="bio-transkription"></span></a>
+<a class="navlink" href="#bio-splitsning"><span class="num">09</span>Exoner och introner<span class="check" data-check="bio-splitsning"></span></a>
+<a class="navlink" href="#bio-translation"><span class="num">10</span>Translation och den genetiska koden<span class="check" data-check="bio-translation"></span></a>
+<div class="navgroup">D5–D7 · Gener i förändring</div>
+<a class="navlink" href="#bio-reglering"><span class="num">11</span>Genreglering<span class="check" data-check="bio-reglering"></span></a>
+<a class="navlink" href="#bio-epigenetik"><span class="num">12</span>Epigenetik<span class="check" data-check="bio-epigenetik"></span></a>
+<a class="navlink" href="#bio-mutation"><span class="num">13</span>Genmutationer<span class="check" data-check="bio-mutation"></span></a>
+<a class="navlink" href="#bio-kromosom"><span class="num">14</span>Kromosomförändringar<span class="check" data-check="bio-kromosom"></span></a>
+<div class="navgroup">E1 · Hur egenskaper ärvs</div>
+<a class="navlink" href="#bio-mendel"><span class="num">15</span>Mendel och ärftlighet<span class="check" data-check="bio-mendel"></span></a>
+<a class="navlink" href="#bio-mono"><span class="num">16</span>Monohybrid nedärvning<span class="check" data-check="bio-mono"></span></a>
+<a class="navlink" href="#bio-di"><span class="num">17</span>Dihybrid nedärvning<span class="check" data-check="bio-di"></span></a>
+</div>
+<!-- 2. Tankekarta och lektioner -->
+<section class="page bio-page" id="bio-home" hidden>
+<div class="breadcrumb"><a href="#portal">Alla ämnen</a> / <a href="#biologi-course">Biologi</a></div>
+<div class="hero bio-head"><div><div class="eyebrow">Biologi · Kapitel 01</div><h1>Genetik</h1>
+<p>Varför kan två lila ärtplantor få avkommor med vita blommor? Börja i cellen och följ informationen hela vägen från DNA till blomfärg.</p>
+<div class="heroactions"><a class="actionlink" href="#bio-cell" id="bio-continue">Börja med cellen →</a><a class="actionlink secondary" href="#bio-quiz">Quiz · 51 frågor</a></div></div>
+<div data-bio-mini="hero"></div></div>
+<h2>Tankekarta</h2><p>Välj ett avsnitt eller följ de fyra grenarna i ordning. Sidnumren följer presentationerna.</p>
+<div class="bio-map"><strong>Genetik</strong><div class="bio-branch"><header><span data-bio-mini="cell"></span><div><div class="eyebrow">D1–D3 · s. 133–140</div><h3>Cellen och DNA</h3></div></header><a href="#bio-cell"><span class="num">01</span>Cellen och dess delar<span class="check" data-check="bio-cell"></span></a><a href="#bio-dna"><span class="num">02</span>DNA och gener<span class="check" data-check="bio-dna"></span></a><a href="#bio-baser"><span class="num">03</span>DNA:s byggstenar<span class="check" data-check="bio-baser"></span></a><a href="#bio-kromatin"><span class="num">04</span>Kromosomer och histoner<span class="check" data-check="bio-kromatin"></span></a><a href="#bio-protein"><span class="num">05</span>Aminosyror och proteiner<span class="check" data-check="bio-protein"></span></a><a href="#bio-rna"><span class="num">06</span>Tre sorters RNA<span class="check" data-check="bio-rna"></span></a><a href="#bio-replikation"><span class="num">07</span>Replikation<span class="check" data-check="bio-replikation"></span></a></div><div class="bio-branch"><header><span data-bio-mini="rna"></span><div><div class="eyebrow">D4 · s. 142–146</div><h3>Proteinsyntesen</h3></div></header><a href="#bio-transkription"><span class="num">08</span>Transkription<span class="check" data-check="bio-transkription"></span></a><a href="#bio-splitsning"><span class="num">09</span>Exoner och introner<span class="check" data-check="bio-splitsning"></span></a><a href="#bio-translation"><span class="num">10</span>Translation och den genetiska koden<span class="check" data-check="bio-translation"></span></a></div><div class="bio-branch"><header><span data-bio-mini="mutation"></span><div><div class="eyebrow">D5–D7 · s. 148–152</div><h3>Gener i förändring</h3></div></header><a href="#bio-reglering"><span class="num">11</span>Genreglering<span class="check" data-check="bio-reglering"></span></a><a href="#bio-epigenetik"><span class="num">12</span>Epigenetik<span class="check" data-check="bio-epigenetik"></span></a><a href="#bio-mutation"><span class="num">13</span>Genmutationer<span class="check" data-check="bio-mutation"></span></a><a href="#bio-kromosom"><span class="num">14</span>Kromosomförändringar<span class="check" data-check="bio-kromosom"></span></a></div><div class="bio-branch"><header><span data-bio-mini="mendel"></span><div><div class="eyebrow">E1 · s. 161–168</div><h3>Hur egenskaper ärvs</h3></div></header><a href="#bio-mendel"><span class="num">15</span>Mendel och ärftlighet<span class="check" data-check="bio-mendel"></span></a><a href="#bio-mono"><span class="num">16</span>Monohybrid nedärvning<span class="check" data-check="bio-mono"></span></a><a href="#bio-di"><span class="num">17</span>Dihybrid nedärvning<span class="check" data-check="bio-di"></span></a></div></div>
+<details><summary>Underlag och fördjupning</summary><p>De fyra presentationerna om genetik på cell- och molekylnivå, proteinsyntes, genreglering och mutationer samt Mendels försök ligger till grund för kapitlet. Figurerna är schematiska och inte skalenliga.</p>
+<p>Fördjupa dig i <a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi#SG1">standardkoden hos NCBI</a>, <a href="https://www.genome.gov/genetics-glossary/Epigenetics">epigenetik hos NHGRI</a> och <a href="https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/">genvarianter hos MedlinePlus</a>.</p></details>
+</section>
+
+<section class="page bio-page" id="bio-cell" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 01 av 17 · Cellen och DNA</div><h1>Cellen och dess delar</h1><p>Var i cellen byggs ett protein?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Ditt liv började med en enda befruktad äggcell. När en sådan cell delar sig bildas nya <b>celler</b>, små levande enheter som tillsammans bygger upp kroppen. En nervcell kan ha långa utskott som leder signaler. En muskelcell kan dra ihop sig. Här ser du delar som många av kroppens celler har gemensamt.</p><p><b>Cellmembranet</b> är den tunna gränsen som styr vilka ämnen som passerar. Innanför finns <b>cytoplasman</b>, alltså vätskan och strukturerna utanför cellkärnan. En del av strukturerna kallas organeller. Var och en har en särskild uppgift.</p></div><figure data-bio-fig="cell"></figure></div>
+    <p>I <b>cellkärnan</b> ligger det mesta av cellens DNA, molekylen som bär ärftlig information. En arbetskopia av en del av informationen kan ta sig ut genom en öppning i kärnans hölje. En <b>ribosom</b> läser kopian och bygger ett protein, en molekyl som kan utföra en uppgift i cellen.</p>
+    <div class="bio-lab" data-bio-lab="cell"><div class="eyebrow">Interaktiv modell</div><h3>En djurcell i genomskärning</h3></div>
+    
+    <div class="call"><b>En muskel i en uppförsbacke</b><p>När du cyklar måste proteiner i musklerna arbeta. De använder energi som finns tillgänglig i molekylen ATP. Muskler som arbetar länge har ofta många <b>mitokondrier</b>, där mycket av cellens ATP bildas. Peka ut en mitokondrie och sedan en ribosom. De bidrar på olika sätt till att muskeln fungerar.</p></div>
+    <details><summary>Varför är det praktiskt att kopian kan lämna kärnan?</summary><p>Cellen kan behålla sitt DNA skyddat i kärnan och samtidigt låta flera ribosomer använda kopior i cytoplasman. Bakterier saknar cellkärna men har också DNA och ribosomer.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-cell">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-cell" aria-label="Anteckningar för Cellen och dess delar" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-home">← Tankekarta</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-cell"> Klar</label>
+   <a class="actionlink" href="#bio-dna">DNA och gener →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-dna" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 02 av 17 · Cellen och DNA</div><h1>DNA och gener</h1><p>Hur kan en molekyl påverka en blommas färg?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p><b>Genetik</b> är läran om hur egenskaper ärvs och varierar. När en ärtplanta bildar frön förs information vidare genom DNA. DNA är en lång molekyl uppbyggd av mindre delar i en bestämd ordning. Den ordningen bär information, ungefär som bokstävernas ordning i ett ord.</p><p>En <b>kromosom</b> består av DNA och proteiner som hjälper till att packa det. Längs samma kromosom ligger många <b>gener</b>. En gen är ett avsnitt av DNA som innehåller information för att göra en fungerande RNA-molekyl. RNA är en släkting till DNA. En del RNA fungerar som arbetskopior som ribosomer använder för att bygga protein.</p></div><figure data-bio-fig="dna"></figure></div>
+    <p>Tänk dig en kokbok. Hela boksamlingen motsvarar cellens arvsmassa, en volym motsvarar en kromosom och ett recept motsvarar en gen. Mellan recepten finns bland annat instruktioner om när de ska användas.</p>
+    <div class="bio-lab" data-bio-lab="dna"><div class="eyebrow">Interaktiv modell</div><h3>Från cell till byggsten</h3></div>
+    
+    <div class="call"><b>Från gen till lila kronblad</b><p>En ärtplanta behöver flera proteiner för att bilda lila färgämne. Om en gen ger ett fungerande protein som styr tillverkningen kan blomman bli lila. Om båda ärvda versionerna saknar den funktionen kan blomman bli vit. Färgen är alltså resultatet av något som händer i cellen.</p></div>
+    <details><summary>Är allt DNA ett recept på protein?</summary><p>Nej. Vissa gener ger RNA som självt har en uppgift. Andra DNA-avsnitt kan till exempel styra hur mycket en gen används.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-dna">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-dna" aria-label="Anteckningar för DNA och gener" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-cell">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-dna"> Klar</label>
+   <a class="actionlink" href="#bio-baser">DNA:s byggstenar →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-baser" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 03 av 17 · Cellen och DNA</div><h1>DNA:s byggstenar</h1><p>Varför passar A ihop med T?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>En <b>nukleotid</b> består av en fosfatgrupp, ett socker och en kvävebas. Sockret i DNA heter <b>deoxiribos</b>. Det finns fyra vanliga baser i DNA – adenin (A), tymin (T), cytosin (C) och guanin (G).</p><p>Tänk dig en vriden repstege, en <b>dubbelhelix</b>. Socker och fosfat bildar långsidorna. Två baser bildar varje stegpinne. Deras form och kemiska grupper gör att A passar med T genom två vätebindningar och C med G genom tre. En sådan kombination heter <b>baspar</b>.</p></div><figure data-bio-fig="baser"></figure></div>
+    <p>Strängarna är <b>komplementära</b>. Känner du den ena vet du därför den andra. De löper åt motsatta håll. Beteckningarna 5′ och 3′ kommer från numreringen av kolatomer i sockret och hjälper dig hålla reda på riktningen.</p>
+    <div class="bio-lab" data-bio-lab="baser"><div class="eyebrow">Interaktiv modell</div><h3>Bygg den andra DNA-strängen</h3></div>
+    
+    <div class="call"><b>Läs rakt över stegen</b><p>Om det står 5′–ATGC–3′ på ena sidan står det 3′–TACG–5′ mitt emot. Vill du i stället skriva den andra strängen från dess egen 5′-ände måste du läsa den baklänges. Då får du 5′–GCAT–3′.</p></div>
+    <details><summary>Hur kom forskarna fram till formen?</summary><p>År 1953 beskrev James Watson och Francis Crick dubbelhelixen. Viktiga ledtrådar kom från röntgenbilder av DNA, bland annat Foto 51 som Raymond Gosling tog under Rosalind Franklins ledning.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-baser">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-baser" aria-label="Anteckningar för DNA:s byggstenar" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-dna">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-baser"> Klar</label>
+   <a class="actionlink" href="#bio-kromatin">Kromosomer och histoner →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-kromatin" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 04 av 17 · Cellen och DNA</div><h1>Kromosomer och histoner</h1><p>Hur ryms två meter DNA i en cellkärna?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Om du sträckte ut allt DNA i en vanlig mänsklig cellkärna före kopieringen skulle det bli ungefär två meter. I kärnan lindas DNA runt små grupper av proteiner som kallas <b>histoner</b>. En sådan grupp med DNA runt sig kallas en <b>nukleosom</b>.</p><p>DNA tillsammans med sina proteiner kallas <b>kromatin</b>. Det kan packas olika tätt. Inför celldelningen packas det så tätt att enskilda kromosomer blir tydliga i mikroskop. De finns även när de är löst packade.</p></div><figure data-bio-fig="kromatin"></figure></div>
+    <p>En typisk mänsklig kroppscell har 46 kromosomer. Av de 23 paren är 22 par <b>autosomer</b>. Det sista paret är könskromosomer, oftast XX eller XY. Ett ägg och en spermie bidrar vanligen med 23 kromosomer var vid befruktning.</p>
+    <div class="bio-lab" data-bio-lab="kromatin"><div class="eyebrow">Interaktiv modell</div><h3>Följ hur DNA packas</h3></div>
+    
+    <div class="call"><b>Varför ser en kromosom ibland ut som ett X?</b><p>Efter kopieringen hålls två likadana kopior, <b>systerkromatider</b>, ihop vid ett område som kallas centromeren. När de packas tätt kan de se ut som ett X. Även en kopierad kromosom 7 kan se ut så. Formen säger alltså inget om att det är just könskromosomen X.</p></div>
+    <details><summary>Hur många kromosomer finns direkt efter kopieringen i en typisk mänsklig kroppscell?</summary><p>Fortfarande 46, med sammanlagt 92 systerkromatider. Först när systrarna skiljs åt räknas de som egna kromosomer. Efter delningen får varje ny cell 46.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-kromatin">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-kromatin" aria-label="Anteckningar för Kromosomer och histoner" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-baser">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-kromatin"> Klar</label>
+   <a class="actionlink" href="#bio-protein">Aminosyror och proteiner →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-protein" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 05 av 17 · Cellen och DNA</div><h1>Aminosyror och proteiner</h1><p>Hur avgör formen vad ett protein kan göra?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>En <b>aminosyra</b> är en liten molekyl med en del som varierar, en sidokedja. För att bygga proteiner använder cellen framför allt 20 olika sorters aminosyror. Ribosomen fogar ihop dem med <b>peptidbindningar</b> till en kedja. En kort kedja kallas ofta en peptid. Omkring 50 aminosyror används ibland som tumregel för gränsen mot protein.</p><p>Vissa sidokedjor dras till vatten, andra hamnar hellre inuti proteinet. Laddade delar kan dra till sig eller stöta bort varandra. Därför styr <b>ordningen</b> hur kedjan veckas. Ett fungerande protein kan bestå av flera veckade kedjor.</p></div><figure data-bio-fig="protein"></figure></div>
+    <p>Ett <b>enzym</b> påskyndar en kemisk reaktion. Molekylen som ska förändras behöver passa i enzymets aktiva yta. I saliv finns enzymet amylas som bryter ner stärkelse. När du tuggar bröd en stund kan du märka en sötare smak när mindre sockerarter bildas.</p>
+    <div class="bio-lab" data-bio-lab="protein"><div class="eyebrow">Interaktiv modell</div><h3>Från kedja till fungerande protein</h3></div>
+    
+    <div class="call"><b>Samma byggstenar, olika jobb</b><p>Keratin ger stadga åt naglar och hår. Hemoglobin transporterar syre. Antikroppar känner igen särskilda strukturer hos främmande ämnen. Hormonet insulin bär en signal som tas emot av ett annat protein, en receptor på cellens yta.</p></div>
+    <details><summary>Måste ett byte av en aminosyra förstöra funktionen?</summary><p>Nej. Ett byte långt från den aktiva ytan kan ha liten effekt. Ett byte som ändrar ytans form eller laddning kan däremot göra det svårare för rätt molekyl att binda.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-protein">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-protein" aria-label="Anteckningar för Aminosyror och proteiner" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-kromatin">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-protein"> Klar</label>
+   <a class="actionlink" href="#bio-rna">Tre sorters RNA →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-rna" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 06 av 17 · Cellen och DNA</div><h1>Tre sorters RNA</h1><p>Vem bär receptet och vem hämtar byggstenarna?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p><b>RNA</b> består av nukleotider precis som DNA. Sockret är ribos. Basen uracil (U) tar tyminets plats och kan para med A. RNA är oftast enkelsträngat, men delar av strängen kan vika sig och bilda baspar med varandra.</p><p><b>mRNA</b> betyder budbärar-RNA. Det bär en kopia av information till ribosomen. Ribosomen läser tre baser i taget. Varje sådan grupp i den lästa delen av mRNA heter ett <b>kodon</b>. Ett kodon anger en aminosyra eller stopp.</p></div><figure data-bio-fig="rna"></figure></div>
+    <p><b>tRNA</b> är transport-RNA. I ena änden kan det bära en aminosyra. På andra sidan finns tre baser som kallas <b>antikodon</b>. De passar mot ett kodon. <b>rRNA</b> är ribosomalt RNA. Det bygger tillsammans med proteiner upp ribosomen och hjälper till att skapa peptidbindningar.</p>
+    <div class="bio-lab" data-bio-lab="rna"><div class="eyebrow">Interaktiv modell</div><h3>Följ arbetsfördelningen i ribosomen</h3></div>
+    
+    <div class="call"><b>En leverans med adress</b><p>Ett mRNA visar 5′–AUG–3′. Ett tRNA med antikodonet 3′–UAC–5′ passar där. Det har laddats med aminosyran metionin av ett särskilt enzym. Tänk på antikodonet som adressen och aminosyran som paketet.</p></div>
+    <details><summary>Varför behöver vi tre sorters RNA här?</summary><p>mRNA bestämmer ordningen, tRNA kopplar rätt byggsten till rätt kodon och rRNA ingår i den struktur som fogar ihop byggstenarna.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-rna">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-rna" aria-label="Anteckningar för Tre sorters RNA" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-protein">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-rna"> Klar</label>
+   <a class="actionlink" href="#bio-replikation">Replikation →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-replikation" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D1–D3 · s. 133–140</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 07 av 17 · Cellen och DNA</div><h1>Replikation</h1><p>Hur får två nya celler varsin kopia av DNA?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>När huden förnyas delar sig celler. Innan en kroppscell delar sig måste den kopiera sitt DNA. Kopieringen kallas <b>replikation</b>. Varje gammal sträng används som en mall för en ny sträng.</p><p>Enzymet <b>helikas</b> skiljer strängarna åt genom att bryta vätebindningarna mellan baserna. Där DNA öppnas uppstår en Y-formad replikationsgaffel. Ett kort startstycke, en <b>primer</b>, ger enzymet DNA-polymeras en ände att bygga vidare på.</p></div><figure data-bio-fig="replikation"></figure></div>
+    <p><b>DNA-polymeras</b> kopplar på nukleotider vid den nya strängens 3′-ände. En ny sträng växer därför alltid från 5′ till 3′. Eftersom mallarna är motriktade kan bara den ena nya strängen följa gaffeln utan avbrott. Den andra byggs i korta bitar som kallas Okazakifragment.</p>
+    <div class="bio-lab" data-bio-lab="replikation"><div class="eyebrow">Interaktiv modell</div><h3>Öppna och kopiera DNA</h3></div>
+    
+    <div class="call"><b>Två sätt att följa en öppning</b><p>Tänk att gaffeln rör sig åt höger. Den ledande strängen växer åt höger. På den släpande strängen börjar nya bitar nära gaffeln och växer åt vänster. När startstyckena har ersatts med DNA sammanfogar enzymet ligas bitarna.</p></div>
+    <details><summary>Vad betyder det att kopieringen är semikonservativ?</summary><p>Var och en av de två DNA-molekylerna har kvar en gammal sträng och har fått en ny. Basparningen gör att de i regel innehåller samma information.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-replikation">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-replikation" aria-label="Anteckningar för Replikation" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-rna">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-replikation"> Klar</label>
+   <a class="actionlink" href="#bio-transkription">Transkription →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-transkription" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D4 · s. 142–146</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 08 av 17 · Proteinsyntesen</div><h1>Transkription</h1><p>Hur får ribosomen en läsbar kopia av en gen?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Tänk att du vill baka kladdkaka efter mormors recept. Du skriver av en sida och låter boken stå kvar. <b>Transkription</b> betyder att information i ett avsnitt av DNA skrivs av till RNA. För en proteinkodande gen i cellkärnan är det första steget på vägen mot ett protein.</p><p>En <b>promotor</b> är ett DNA-område där cellens maskineri samlas för att starta avskriften. Enzymet RNA-polymeras öppnar en liten del av dubbelhelixen och läser den ena strängen, <b>mallsträngen</b>, från 3′ till 5′.</p></div><figure data-bio-fig="transkription"></figure></div>
+    <p>RNA-polymeras fogar ihop RNA-nukleotider i riktningen 5′ till 3′. A på mallen ger U i RNA, T ger A, C ger G och G ger C. DNA stängs bakom enzymet. Signaler i slutet av området gör att avskriften avslutas. Den första RNA-kopian kallas <b>pre-mRNA</b> och behöver bearbetas.</p>
+    <div class="bio-lab" data-bio-lab="transkription"><div class="eyebrow">Interaktiv modell</div><h3>Bygg RNA i cellkärnan</h3></div>
+    
+    <div class="call"><b>Två DNA-strängar men bara en mall för den här genen</b><p>Läs det korta utsnittet 3′–TAC CGA–5′. RNA blir 5′–AUG GCU–3′. Den andra DNA-strängen kallas den kodande strängen och lyder 5′–ATG GCT–3′. Jämför den med RNA. Bara T och U skiljer dem åt här.</p></div>
+    <details><summary>Är promotor och startkodon samma sak?</summary><p>Nej. Promotorn hjälper cellen att påbörja transkriptionen. Ett startkodon i mRNA anger senare var ribosomen börjar översätta informationen till aminosyror.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-transkription">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-transkription" aria-label="Anteckningar för Transkription" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-replikation">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-transkription"> Klar</label>
+   <a class="actionlink" href="#bio-splitsning">Exoner och introner →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-splitsning" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D4 · s. 142–146</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 09 av 17 · Proteinsyntesen</div><h1>Exoner och introner</h1><p>Vilka delar av kopian får följa med ut?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>En första avskrift av en mänsklig gen kan innehålla flera avsnitt som behöver klippas bort. <b>Introner</b> är de delar som tas bort ur förstadiet till mRNA. <b>Exoner</b> är de delar som finns kvar i den färdiga varianten.</p><p>När intronerna klipps bort och exonerna sammanfogas kallas det <b>splitsning</b>. Ett stort komplex av RNA och proteiner, spliceosomen, känner igen gränserna. Detta sker i kärnan. DNA i kromosomen är kvar i sin ursprungliga form.</p></div><figure data-bio-fig="splitsning"></figure></div>
+    <p>Ett färdigt mRNA har också skyddande ändar. I regel finns en särskild hätta i början och en svans av A-baser i slutet. Nu kan mRNA passera ut genom en kärnpor. Delar av exonerna kan hjälpa till att styra hur mRNA används utan att själva översättas.</p>
+    <div class="bio-lab" data-bio-lab="splitsning"><div class="eyebrow">Interaktiv modell</div><h3>Klipp och sammanfoga RNA</h3></div>
+    
+    <div class="call"><b>Ett recept i flera versioner</b><p>Tänk dig tre avsnitt som beskriver botten, fyllning och glasyr. I en variant används alla tre. I en annan hoppas fyllningen över. Vid <b>alternativ splitsning</b> kan samma gen på liknande sätt ge olika mRNA och därmed olika proteinvarianter.</p></div>
+    <details><summary>Varför syns en intron i pre-mRNA om den ändå ska bort?</summary><p>RNA-polymeras skriver av området i ett sammanhang. Det är vid bearbetningen av RNA som gränserna används för att välja vilka bitar som ska fogas samman.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-splitsning">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-splitsning" aria-label="Anteckningar för Exoner och introner" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-transkription">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-splitsning"> Klar</label>
+   <a class="actionlink" href="#bio-translation">Translation och den genetiska koden →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-translation" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D4 · s. 142–146</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 10 av 17 · Proteinsyntesen</div><h1>Translation och den genetiska koden</h1><p>Hur blir tre bokstäver en aminosyra?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Nu har du kopierat receptet och går hem för att baka. <b>Translation</b> är översättningen från ordningen på mRNA:s baser till ordningen på aminosyror. Transkription och translation ingår i det som ofta kallas <b>proteinsyntesen</b>.</p><p>Ribosomen läser mRNA från 5′ till 3′. Vanligen ger startkodonet <b>AUG</b> den första aminosyran metionin. Starten bestämmer <b>läsramen</b>, alltså vilka tre baser som hör ihop. Nästa tRNA passar mot nästa kodon. Ribosomen bildar en peptidbindning och flyttar sig tre baser. Ett tomt tRNA kan lämna ribosomen och laddas igen.</p></div><figure data-bio-fig="translation"></figure></div>
+    <p>Den <b>genetiska koden</b> är sambandet mellan kodon och aminosyror. Fyra möjliga baser på tre platser ger 4 × 4 × 4 = 64 möjliga kodon. I standardkoden anger 61 en aminosyra. Vid UAA, UAG eller UGA binder i stället en frisättningsfaktor som hjälper till att släppa kedjan.</p>
+    <div class="bio-lab" data-bio-lab="translation"><div class="eyebrow">Interaktiv modell</div><h3>Se ribosomen läsa mRNA</h3></div>
+    <div class="bio-lab" data-bio-lab="wheel"><div class="eyebrow">Slå upp ett kodon</div><h3>Det genetiska kodonhjulet</h3></div>
+    <div class="call"><b>Ett helt exempel i fyra kodon</b><p>Läs AUG GCU UUU UAA. Du får metionin, alanin och fenylalanin. UAA ger stopp. Kedjan har tre aminosyror. Det här är ett förkortat övningsexempel. I en cell kan flera ribosomer läsa samma mRNA samtidigt och bygga varsin kedja.</p></div>
+    <details><summary>Varför går det inte alltid att räkna baklänges från ett protein till ett enda mRNA?</summary><p>Flera kodon kan betyda samma sak. Både UUU och UUC ger fenylalanin. Prova att ändra den sista basen i kodonhjulet.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-translation">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-translation" aria-label="Anteckningar för Translation och den genetiska koden" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-splitsning">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-translation"> Klar</label>
+   <a class="actionlink" href="#bio-reglering">Genreglering →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-reglering" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D5–D7 · s. 148–152</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 11 av 17 · Gener i förändring</div><h1>Genreglering</h1><p>Hur kan en nervcell och en muskelcell ha samma DNA?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Vilka gener en cell använder påverkar vilka proteiner den innehåller. När information från en gen används för att bilda RNA och ibland protein kallas det <b>genuttryck</b>. <b>Genreglering</b> innebär att cellen styr när, var och hur mycket av produkten som bildas.</p><p>Vissa gener behövs i många celler för grundläggande uppgifter. Andra är särskilt aktiva i vissa celltyper. När en omogen cell specialiseras förändras genuttrycket. En nervcell och en muskelcell kan därför få olika form och funktion trots nästan identiskt DNA.</p></div><figure data-bio-fig="reglering"></figure></div>
+    <p>En <b>transkriptionsfaktor</b> är ett protein som påverkar avskriften. Många sådana faktorer känner igen bestämda områden på DNA. En aktivator kan underlätta starten för RNA-polymeras. En hämmare kan försvåra den. Även efter avskriften kan små icke-kodande RNA binda till mRNA, bromsa translationen eller påskynda nedbrytningen.</p>
+    <div class="bio-lab" data-bio-lab="reglering"><div class="eyebrow">Interaktiv modell</div><h3>Styr hur mycket protein som bildas</h3></div>
+    
+    <div class="call"><b>Två sätt att minska en beställning</b><p>En cell kan göra färre kopior av en gen. Den kan också bryta ner fler av kopiorna som redan har bildats. I båda fallen får ribosomerna färre användbara instruktioner. Prova skillnaden i modellen.</p></div>
+    <details><summary>Kan en gen vara aktiv trots att det finns lite av dess protein?</summary><p>Ja. Mycket RNA kan bildas samtidigt som mRNA snabbt bryts ner, translationen bromsas eller proteinet bryts ner.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-reglering">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-reglering" aria-label="Anteckningar för Genreglering" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-translation">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-reglering"> Klar</label>
+   <a class="actionlink" href="#bio-epigenetik">Epigenetik →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-epigenetik" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D5–D7 · s. 148–152</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 12 av 17 · Gener i förändring</div><h1>Epigenetik</h1><p>Vad händer om ett recept blir svårt att komma åt?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Tänk på DNA som en lång text. Du kan göra en sida svårare att öppna utan att ändra en enda bokstav. <b>Epigenetik</b> handlar om förändringar i hur arvsmassan används som kan bestå när celler delas utan att basordningen ändras.</p><p>En <b>metylgrupp</b> är en liten kemisk grupp, CH₃. När den fästs på exempelvis cytosin i DNA kallas det DNA-metylering. Mycket metylering vid vissa promotorer hänger ofta ihop med lägre genuttryck. Det kan bli svårare för aktiverande proteiner att binda.</p></div><figure data-bio-fig="epigenetik"></figure></div>
+    <p>Även histonerna kan få kemiska markeringar. Dessa kan påverka hur tätt DNA packas och vilka andra proteiner som binder. En metylgrupp på en histon kan förknippas med ökad eller minskad aktivitet beroende på var den sitter.</p>
+    <div class="bio-lab" data-bio-lab="epigenetik"><div class="eyebrow">Interaktiv modell</div><h3>Jämför löst och tätt packat kromatin</h3></div>
+    
+    <div class="call"><b>Hur en hudcell behåller sin specialisering</b><p>När en hudcell delar sig kan dottercellerna behålla många av de markeringar som bidrar till hudcellens genuttryck. Miljö och levnadsvanor kan också påverka epigenetiska mönster. En förändring i en hudcell behöver däremot inte gå i arv till ett barn.</p></div>
+    <details><summary>Vad skiljer metylering från att ett C byts mot ett T?</summary><p>Vid metylering sitter en kemisk markering på basen. Vid ett bestående basbyte har själva ordningen i DNA ändrats. Det kallas mutation.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-epigenetik">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-epigenetik" aria-label="Anteckningar för Epigenetik" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-reglering">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-epigenetik"> Klar</label>
+   <a class="actionlink" href="#bio-mutation">Genmutationer →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-mutation" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D5–D7 · s. 148–152</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 13 av 17 · Gener i förändring</div><h1>Genmutationer</h1><p>Kan en enda bokstav ändra ett helt protein?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>En <b>mutation</b> är en bestående förändring i DNA. Den kan uppstå genom ett kopieringsfel eller när en skada på DNA inte repareras korrekt. UV-strålning, joniserande strålning och vissa ämnen i tobaksrök kan skada DNA. Cellen har enzymer som upptäcker och reparerar många skador.</p><p>Vid <b>substitution</b> byts en bas ut. TTT kan bli TTC på den kodande DNA-strängen. Då blir UUU i mRNA till UUC. Båda kodar för fenylalanin. Det kallas en tyst eller synonym mutation. Andra byten kan ge en annan aminosyra eller ett för tidigt stopp.</p></div><figure data-bio-fig="mutation"></figure></div>
+    <p>Vid <b>insertion</b> läggs baser till och vid <b>deletion</b> tas baser bort. Om antalet i en kodande del inte är delbart med tre förskjuts läsramen. Många kodon efter ändringen kan då få ny betydelse. Även en förändring i ett område som inte kodar för protein kan påverka exempelvis genreglering.</p>
+    <div class="bio-lab" data-bio-lab="mutation"><div class="eyebrow">Interaktiv modell</div><h3>Ändra en bas och jämför läsramarna</h3></div>
+    
+    <div class="call"><b>Vad kan gå i arv?</b><p>En mutation i en hudcell kan föras vidare till nya hudceller. En mutation som finns i ett ägg eller en spermie som deltar i befruktningen kan föras vidare till ett barn. Många mutationer har liten eller ingen märkbar effekt. Ärftlig variation som är gynnsam i en viss miljö kan bli vanligare genom naturligt urval.</p></div>
+    <details><summary>Vad händer om precis tre baser tas bort?</summary><p>Läsramen efter ändringen bevaras. En hel aminosyra kan gå förlorad. Om borttagningen går över en kodongräns kan även det nya kodonet vid gränsen förändras.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-mutation">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-mutation" aria-label="Anteckningar för Genmutationer" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-epigenetik">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-mutation"> Klar</label>
+   <a class="actionlink" href="#bio-kromosom">Kromosomförändringar →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-kromosom" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / D5–D7 · s. 148–152</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 14 av 17 · Gener i förändring</div><h1>Kromosomförändringar</h1><p>Vad är skillnaden mellan en extra kromosom och en extra bit?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>I en <b>karyotyp</b> visas kromosomerna ordnade efter bland annat storlek och bandmönster. Genom att jämföra paren kan man upptäcka avvikande antal och stora förändringar av strukturen. Små basbyten syns inte i en sådan bild.</p><p>När kromosomer fördelas vid celldelning kan två kopior följa med till samma cell. Om en könscell då får två exemplar av en viss kromosom kan den befruktade äggcellen få tre. Det kallas <b>trisomi</b>. Om bara ett exemplar finns i stället för två kallas det <b>monosomi</b>.</p></div><figure data-bio-fig="kromosom"></figure></div>
+    <p>Vid en strukturell förändring kan en bit saknas (deletion), vara dubblerad (duplikation), vändas (inversion) eller flyttas till en annan kromosom (translokation). Effekten beror bland annat på vilka gener som påverkas och hur många kopior som finns.</p>
+    <div class="bio-lab" data-bio-lab="kromosom"><div class="eyebrow">Interaktiv modell</div><h3>Jämför kromosomuppsättningar</h3></div>
+    
+    <div class="call"><b>Läs siffrorna i en karyotyp</b><p>Vid trisomi 21 finns tre exemplar av kromosom 21. Talet 21 anger vilket par det gäller. Om resten av uppsättningen är som vanligt blir det totalt 47 kromosomer. Många förändringar i antal uppkommer av en slump och är inte nedärvda från en förälder.</p></div>
+    <details><summary>Varför kan en extra kopia påverka kroppen?</summary><p>Fler kopior av en gen kan leda till mer av dess produkt. För många olika gener samtidigt kan detta påverka balansen mellan proteiner under utvecklingen.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-kromosom">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-kromosom" aria-label="Anteckningar för Kromosomförändringar" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-mutation">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-kromosom"> Klar</label>
+   <a class="actionlink" href="#bio-mendel">Mendel och ärftlighet →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-mendel" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / E1 · s. 161–168</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 15 av 17 · Hur egenskaper ärvs</div><h1>Mendel och ärftlighet</h1><p>Hur kan en vit blomma dyka upp igen?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>På 1800-talet korsade den österrikiske munken och naturforskaren <b>Gregor Mendel</b> ärtplantor och räknade bland annat blommornas färger och frönas former. Genom att följa flera generationer visade han att ärftliga faktorer kan föras vidare även om de inte syns. Hans resultat fick bred uppmärksamhet omkring år 1900.</p><p>De två kromosomer som hör ihop i ett autosompar kallas <b>homologa kromosomer</b>. De har motsvarande gener på samma platser. En sådan plats heter <b>locus</b>. Olika varianter av en gen kallas <b>alleler</b>. En individ får vanligen en allel från vardera föräldern.</p></div><figure data-bio-fig="mendel"></figure></div>
+    <p>I vår förenklade modell betyder B lila och b vit. Kombinationen av alleler är individens <b>genotyp</b> för genen. Den observerbara egenskapen är dess <b>fenotyp</b>. BB och bb är homozygota, alltså två lika alleler. Bb är heterozygot, med två olika.</p>
+    <div class="bio-lab" data-bio-lab="mendel"><div class="eyebrow">Interaktiv modell</div><h3>Följ ärtorna i tre generationer</h3></div>
+    
+    <div class="call"><b>Var tog den vita färgen vägen?</b><p>En planta med Bb blir lila eftersom en fungerande B-allel räcker för färgbildningen. B kallas dominant och b recessiv. En Bb-planta kan ändå föra vidare b. Två sådana plantor kan därför få en vit avkomma med bb.</p></div>
+    <details><summary>Betyder dominant att en allel är vanligare eller bättre?</summary><p>Nej. Dominans beskriver hur en egenskap ser ut hos en heterozygot. Hur vanlig en allel är i en population är en annan fråga.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-mendel">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-mendel" aria-label="Anteckningar för Mendel och ärftlighet" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-kromosom">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-mendel"> Klar</label>
+   <a class="actionlink" href="#bio-mono">Monohybrid nedärvning →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-mono" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / E1 · s. 161–168</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 16 av 17 · Hur egenskaper ärvs</div><h1>Monohybrid nedärvning</h1><p>Hur räknar du sannolikheten för vita blommor?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Vid <b>monohybrid nedärvning</b> följer vi en gen. När könsceller bildas genom en särskild celldelning, <b>meios</b>, skiljs kromosomerna i ett par åt. Därför får varje könscell bara en av de två allelerna för genen. Det är Mendels segregationslag.</p><p>En Bb-planta ger i modellen lika ofta B som b. Vid befruktningen kombineras en allel från varje förälder. I ett <b>korsningsschema</b> skriver du den ena förälderns möjliga bidrag över kolumnerna och den andras längs raderna. Varje ruta visar en möjlig kombination.</p></div><figure data-bio-fig="mono"></figure></div>
+    <p>Vid Bb × Bb blir rutorna BB, Bb, Bb och bb. För genotyperna är förhållandet 1 ∶ 2 ∶ 1. Vid fullständig dominans ger tre rutor lila och en vit. Förhållandet mellan fenotyperna kallas här <b>klyvningstalet</b> 3 ∶ 1.</p>
+    <div class="bio-lab" data-bio-lab="mono"><div class="eyebrow">Interaktiv modell</div><h3>Korsa två ärtplantor</h3></div>
+    
+    <div class="call"><b>Fyra frön är inget löfte</b><p>Sannolikheten för vitt är ½ × ½ = ¼ för varje avkomma. Bland 80 avkommor förväntar vi oss ungefär 20 vita. Om de första tre är lila är chansen för vitt i nästa oberoende försök fortfarande 25 %.</p></div>
+    <details><summary>Hur kan du undersöka om en lila planta är BB eller Bb?</summary><p>Korsa med en vit bb-planta. En vit avkomma visar att den lila plantan har b. Om alla avkommor är lila kan plantan vara BB, men med få avkommor kan även Bb ha gett bara lila av en slump.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-mono">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-mono" aria-label="Anteckningar för Monohybrid nedärvning" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-mendel">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-mono"> Klar</label>
+   <a class="actionlink" href="#bio-di">Dihybrid nedärvning →</a></div>
+</section>
+
+<section class="page bio-page" id="bio-di" hidden>
+  <div class="breadcrumb"><a href="#biologi-course">Biologi</a> / <a href="#bio-home">Genetik · Tankekarta</a> / E1 · s. 161–168</div>
+  <div class="chapterhead"><div class="eyebrow">Avsnitt 17 av 17 · Hur egenskaper ärvs</div><h1>Dihybrid nedärvning</h1><p>Hur går det att följa två egenskaper på en gång?</p></div>
+  <article class="article">
+    <div class="bio-intro"><div><p>Vid <b>dihybrid nedärvning</b> följer vi två gener samtidigt. Nu använder vi påhittade djur med två egenskaper från presentationen. S ger kort svans och s lång. B ger brun päls och b vit. B står nu för pälsfärg hos djuren. Varje stor bokstav är dominant över motsvarande liten.</p><p>Generna i exemplet sitter på olika kromosompar. Hur det ena paret fördelas vid meios påverkar då inte hur det andra fördelas. Det kallas <b>oberoende fördelning</b>. En individ med SsBb kan ge fyra lika sannolika kombinationer i könscellerna – SB, Sb, sB och sb.</p></div><figure data-bio-fig="di"></figure></div>
+    <p>Vid SsBb × SsBb får vi fyra gånger fyra rutor. Sannolikheten för kort svans är ¾ och för brun päls ¾. För båda samtidigt multiplicerar du sannolikheterna. Då får du ¾ × ¾ = 9/16. Prova att markera en ruta och följ bokstäverna från föräldrarna.</p>
+    <div class="bio-lab" data-bio-lab="di"><div class="eyebrow">Interaktiv modell</div><h3>Bygg ett korsningsschema med 16 rutor</h3></div>
+    
+    <div class="call"><b>Räkna utan alla rutorna</b><p>Lång svans kräver ss och vit päls kräver bb. Sannolikheten för lång och vit blir ¼ × ¼ = 1/16. Kort och vit ger ¾ × ¼ = 3/16. Lång och brun ger ¼ × ¾ = 3/16. Tillsammans med de nio kortsvansade bruna får du 9 ∶ 3 ∶ 3 ∶ 1.</p></div>
+    <details><summary>Får man alltid 9 ∶ 3 ∶ 3 ∶ 1 när två egenskaper studeras?</summary><p>Nej. Här är båda föräldrarna heterozygota för båda generna. Vi antar fullständig dominans för varje egenskap, oberoende fördelning och lika livskraft. Gener nära varandra på samma kromosom är ofta kopplade och kan ärvas ihop oftare.</p></details>
+    <a class="bio-test" href="#bio-quiz" data-bio-filter="bio-di">Testa dig själv · 3 frågor →</a>
+  </article>
+  <details class="notes"><summary>Egna anteckningar</summary><textarea data-note="bio-di" aria-label="Anteckningar för Dihybrid nedärvning" placeholder="Förklara med egna ord…"></textarea></details>
+  <div class="lessonfooter"><a href="#bio-mono">← Föregående</a>
+   <label class="complete"><input type="checkbox" data-complete="bio-di"> Klar</label>
+   <a class="actionlink" href="#bio-quiz">Quiz →</a></div>
+</section>
+<section class="page bio-page" id="bio-quiz" hidden>
+  <div class="breadcrumb"><a href="#bio-home">← Genetik · Tankekarta</a></div>
+  <div class="chapterhead"><div class="eyebrow">Biologi · Genetik</div><h1>Quiz</h1></div>
+  <div class="panel"><div class="quiztop"><label>Välj avsnitt <select id="bio-filter"><option value="">Alla avsnitt · 51 frågor</option></select></label>
+  <button class="secondary" id="bio-new">Börja om</button></div><div id="bio-game" aria-live="polite"></div></div>
+</section>
+<!-- 3. Sökning och quiz. Första alternativet är rätt före blandning. -->
+<script type="application/json">
+{
+  "chapters": [
+    {
+      "id": "bio-cell",
+      "title": "Cellen och dess delar",
+      "desc": "Var i cellen byggs ett protein?"
+    },
+    {
+      "id": "bio-dna",
+      "title": "DNA och gener",
+      "desc": "Hur kan en molekyl påverka en blommas färg?"
+    },
+    {
+      "id": "bio-baser",
+      "title": "DNA:s byggstenar",
+      "desc": "Varför passar A ihop med T?"
+    },
+    {
+      "id": "bio-kromatin",
+      "title": "Kromosomer och histoner",
+      "desc": "Hur ryms två meter DNA i en cellkärna?"
+    },
+    {
+      "id": "bio-protein",
+      "title": "Aminosyror och proteiner",
+      "desc": "Hur avgör formen vad ett protein kan göra?"
+    },
+    {
+      "id": "bio-rna",
+      "title": "Tre sorters RNA",
+      "desc": "Vem bär receptet och vem hämtar byggstenarna?"
+    },
+    {
+      "id": "bio-replikation",
+      "title": "Replikation",
+      "desc": "Hur får två nya celler varsin kopia av DNA?"
+    },
+    {
+      "id": "bio-transkription",
+      "title": "Transkription",
+      "desc": "Hur får ribosomen en läsbar kopia av en gen?"
+    },
+    {
+      "id": "bio-splitsning",
+      "title": "Exoner och introner",
+      "desc": "Vilka delar av kopian får följa med ut?"
+    },
+    {
+      "id": "bio-translation",
+      "title": "Translation och den genetiska koden",
+      "desc": "Hur blir tre bokstäver en aminosyra?"
+    },
+    {
+      "id": "bio-reglering",
+      "title": "Genreglering",
+      "desc": "Hur kan en nervcell och en muskelcell ha samma DNA?"
+    },
+    {
+      "id": "bio-epigenetik",
+      "title": "Epigenetik",
+      "desc": "Vad händer om ett recept blir svårt att komma åt?"
+    },
+    {
+      "id": "bio-mutation",
+      "title": "Genmutationer",
+      "desc": "Kan en enda bokstav ändra ett helt protein?"
+    },
+    {
+      "id": "bio-kromosom",
+      "title": "Kromosomförändringar",
+      "desc": "Vad är skillnaden mellan en extra kromosom och en extra bit?"
+    },
+    {
+      "id": "bio-mendel",
+      "title": "Mendel och ärftlighet",
+      "desc": "Hur kan en vit blomma dyka upp igen?"
+    },
+    {
+      "id": "bio-mono",
+      "title": "Monohybrid nedärvning",
+      "desc": "Hur räknar du sannolikheten för vita blommor?"
+    },
+    {
+      "id": "bio-di",
+      "title": "Dihybrid nedärvning",
+      "desc": "Hur går det att följa två egenskaper på en gång?"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bio-cell",
+      "q": "Vilken del sätter ihop proteinets byggstenar?",
+      "options": [
+        "Ribosomen",
+        "Cellmembranet",
+        "Cellkärnan"
+      ],
+      "why": "Ribosomen läser en arbetskopia av informationen i DNA."
+    },
+    {
+      "id": "bio-cell",
+      "q": "Vilken struktur måste glukos passera för att komma in i en muskelcell?",
+      "options": [
+        "Cellmembranet",
+        "Kärnans hölje",
+        "Ribosomen"
+      ],
+      "why": "Membranet är gränsen mot omgivningen. Särskilda transportproteiner hjälper glukos igenom."
+    },
+    {
+      "id": "bio-cell",
+      "q": "En cell behöver mycket ATP under lång tid. Vad väntar du dig att se?",
+      "options": [
+        "Många mitokondrier",
+        "Flera extra kromosompar",
+        "Inga ribosomer"
+      ],
+      "why": "Mitokondrier kan med hjälp av syre omvandla energi från näringsämnen till ATP."
+    },
+    {
+      "id": "bio-dna",
+      "q": "Vad är en gen i förhållande till DNA?",
+      "options": [
+        "Ett avsnitt av DNA",
+        "En hel cellkärna",
+        "Ett färdigt protein"
+      ],
+      "why": "En DNA-molekyl kan innehålla många gener."
+    },
+    {
+      "id": "bio-dna",
+      "q": "Vad bär informationen i DNA?",
+      "options": [
+        "Byggstenarnas ordning",
+        "Cellens storlek",
+        "Antalet ribosomer"
+      ],
+      "why": "Olika ordningsföljder kan ge olika instruktioner."
+    },
+    {
+      "id": "bio-dna",
+      "q": "Hur kan en gen bidra till lila blommor?",
+      "options": [
+        "Genen ger information för ett protein som påverkar färgämnet",
+        "DNA färgar kronbladen direkt",
+        "Genen är en liten blomma"
+      ],
+      "why": "Proteinets funktion förbinder den ärvda informationen med egenskapen."
+    },
+    {
+      "id": "bio-baser",
+      "q": "Vad får du om du kombinerar deoxiribos, fosfat och en bas?",
+      "options": [
+        "En DNA-nukleotid",
+        "Ett baspar",
+        "En aminosyra"
+      ],
+      "why": "Ett baspar kräver baser från två nukleotider."
+    },
+    {
+      "id": "bio-baser",
+      "q": "Vilka baser sitter mitt emot CGTA i samma ordning från vänster?",
+      "options": [
+        "GCAT",
+        "CGTA",
+        "GCAU"
+      ],
+      "why": "C parar med G och A med T i DNA."
+    },
+    {
+      "id": "bio-baser",
+      "q": "Ett dubbelsträngat DNA innehåller 30 % A. Hur stor andel är G?",
+      "options": [
+        "20 %",
+        "30 %",
+        "40 %"
+      ],
+      "why": "T är också 30 %. De återstående 40 procenten delas lika mellan G och C."
+    },
+    {
+      "id": "bio-kromatin",
+      "q": "Vad lindas DNA runt i en nukleosom?",
+      "options": [
+        "Histoner",
+        "Ribosomer",
+        "Cellmembran"
+      ],
+      "why": "Histoner är proteiner som hjälper till att packa DNA."
+    },
+    {
+      "id": "bio-kromatin",
+      "q": "Hur många autosomer finns vanligen i en mänsklig kroppscell?",
+      "options": [
+        "44",
+        "22",
+        "46"
+      ],
+      "why": "De 22 paren ger 44 autosomer. Två könskromosomer tillkommer."
+    },
+    {
+      "id": "bio-kromatin",
+      "q": "Vad motsvarar de två halvorna i en X-formad kopierad kromosom?",
+      "options": [
+        "Två systerkromatider",
+        "En kromosom från vardera föräldern",
+        "Två olika gener"
+      ],
+      "why": "Systerkromatiderna uppstod genom kopiering av en enda kromosom."
+    },
+    {
+      "id": "bio-protein",
+      "q": "Vad håller ihop aminosyrorna längs en kedja?",
+      "options": [
+        "Peptidbindningar",
+        "Baspar",
+        "Fosfatgrupper"
+      ],
+      "why": "Ribosomen hjälper till att bilda en peptidbindning mellan byggstenarna."
+    },
+    {
+      "id": "bio-protein",
+      "q": "Vilken uppgift har hemoglobin?",
+      "options": [
+        "Transportera syre",
+        "Kopiera DNA",
+        "Bryta ner stärkelse"
+      ],
+      "why": "Amylas bryter ner stärkelse. Hemoglobin finns i röda blodkroppar."
+    },
+    {
+      "id": "bio-protein",
+      "q": "Två kedjor har samma antal av varje aminosyra. Måste de fungera lika?",
+      "options": [
+        "Nej, ordningen kan ge olika veckning",
+        "Ja, antalet bestämmer alltid formen",
+        "Ja, om de finns i samma cell"
+      ],
+      "why": "Sidokedjornas placering påverkar vilka delar som hamnar nära varandra."
+    },
+    {
+      "id": "bio-rna",
+      "q": "Vad skiljer en RNA-nukleotid med U från en DNA-nukleotid med T?",
+      "options": [
+        "Både sockret och basen",
+        "Bara fosfatgruppen",
+        "Bara sockret"
+      ],
+      "why": "RNA innehåller ribos och uracil där DNA har deoxiribos och tymin."
+    },
+    {
+      "id": "bio-rna",
+      "q": "Vilken molekyl bär ett antikodon?",
+      "options": [
+        "tRNA",
+        "mRNA",
+        "DNA"
+      ],
+      "why": "Antikodonet på tRNA passar mot kodonet på mRNA."
+    },
+    {
+      "id": "bio-rna",
+      "q": "Vad händer om ribosomens rRNA inte kan bilda peptidbindningar?",
+      "options": [
+        "Kedjan kan inte förlängas normalt",
+        "DNA kan inte packas runt histoner",
+        "Alla U blir T"
+      ],
+      "why": "rRNA har en direkt roll när aminosyrorna kopplas ihop."
+    },
+    {
+      "id": "bio-replikation",
+      "q": "Vad gör helikas?",
+      "options": [
+        "Skiljer DNA-strängarna åt",
+        "Binder ihop fragmenten",
+        "Bygger protein"
+      ],
+      "why": "Helikas bryter vätebindningarna mellan basparen."
+    },
+    {
+      "id": "bio-replikation",
+      "q": "Varför behövs korta fragment?",
+      "options": [
+        "Mallarna är motriktade och nya strängar växer bara 5′ till 3′",
+        "DNA innehåller fyra sorters baser",
+        "Båda strängarna växer alltid åt vänster"
+      ],
+      "why": "På ena sidan måste polymeraset bygga bort från gaffeln i omgångar."
+    },
+    {
+      "id": "bio-replikation",
+      "q": "Alla gamla strängar är märkta. Vilka kopior bär märkning efter en replikation?",
+      "options": [
+        "Båda, i en sträng var",
+        "Bara den ena, i båda strängarna",
+        "Ingen av dem"
+      ],
+      "why": "Varje ursprunglig sträng fungerar som mall och bevaras i en dubbelhelix."
+    },
+    {
+      "id": "bio-transkription",
+      "q": "Vilket enzym bygger RNA efter en DNA-mall?",
+      "options": [
+        "RNA-polymeras",
+        "DNA-polymeras",
+        "Ligas"
+      ],
+      "why": "RNA-polymeras fogar ihop RNA-nukleotider."
+    },
+    {
+      "id": "bio-transkription",
+      "q": "Mallen är 3′–TAC–5′. Vilken RNA-sekvens bildas?",
+      "options": [
+        "5′–AUG–3′",
+        "5′–ATG–3′",
+        "5′–UAC–3′"
+      ],
+      "why": "Läs mallen och para T med A, A med U och C med G."
+    },
+    {
+      "id": "bio-transkription",
+      "q": "Den kodande strängen visar 5′–GCT–3′. Vad står i RNA före bearbetning?",
+      "options": [
+        "GCU",
+        "CGA",
+        "GCT"
+      ],
+      "why": "Kodande sträng har samma ordning som RNA, med T i stället för U."
+    },
+    {
+      "id": "bio-splitsning",
+      "q": "Vad försvinner normalt ur pre-mRNA vid splitsning?",
+      "options": [
+        "Introner",
+        "Alla exoner",
+        "Hela genen i DNA"
+      ],
+      "why": "Exonerna fogas samman i den färdiga RNA-molekylen."
+    },
+    {
+      "id": "bio-splitsning",
+      "q": "Var sker splitsningen av kärnans pre-mRNA?",
+      "options": [
+        "I cellkärnan",
+        "I ribosomen",
+        "Utanför cellen"
+      ],
+      "why": "Kopian bearbetas innan den förs ut till cytoplasman."
+    },
+    {
+      "id": "bio-splitsning",
+      "q": "Kan en gen ge två olika proteiner utan ändrat DNA?",
+      "options": [
+        "Ja, genom olika val av exoner",
+        "Nej, varje gen ger exakt ett protein",
+        "Ja, genom att allt RNA tas bort"
+      ],
+      "why": "Alternativ splitsning kan ändra vilken information som når ribosomen."
+    },
+    {
+      "id": "bio-translation",
+      "q": "Vilket kodon anger vanligen start?",
+      "options": [
+        "AUG",
+        "UAA",
+        "UGA"
+      ],
+      "why": "AUG anger metionin och markerar normalt början på läsramen."
+    },
+    {
+      "id": "bio-translation",
+      "q": "Hur många aminosyror ger AUG GCU UAA i exemplet?",
+      "options": [
+        "Två",
+        "Tre",
+        "En"
+      ],
+      "why": "AUG ger metionin, GCU alanin och UAA avslutar."
+    },
+    {
+      "id": "bio-translation",
+      "q": "Varför kommer inget vanligt tRNA med en sista aminosyra till UAG?",
+      "options": [
+        "En frisättningsfaktor känner igen stoppet",
+        "UAG är en intron",
+        "Ribosomen läser nu DNA"
+      ],
+      "why": "Stoppkodonet anger att den färdiga kedjan ska släppas."
+    },
+    {
+      "id": "bio-reglering",
+      "q": "Vad innebär det att en gen uttrycks?",
+      "options": [
+        "Informationen används för att bilda RNA och ibland protein",
+        "Genen byter alltid plats",
+        "Cellen delar sig"
+      ],
+      "why": "Genuttryck beskriver hur informationen i genen används."
+    },
+    {
+      "id": "bio-reglering",
+      "q": "Vilken effekt kan en aktiverande transkriptionsfaktor ha?",
+      "options": [
+        "Fler RNA-kopior bildas",
+        "Alla exoner blir introner",
+        "DNA får fler kromosomer"
+      ],
+      "why": "Den kan underlätta starten av transkription."
+    },
+    {
+      "id": "bio-reglering",
+      "q": "Två celler bildar lika mycket mRNA men har olika mycket protein. Vad kan förklara det?",
+      "options": [
+        "Olika snabb nedbrytning av mRNA",
+        "De måste ha olika antal gener",
+        "Bara den ena kan ha DNA"
+      ],
+      "why": "När mRNA bryts ner fortare får ribosomerna mindre tid att läsa det."
+    },
+    {
+      "id": "bio-epigenetik",
+      "q": "Vad är oförändrat vid en rent epigenetisk förändring?",
+      "options": [
+        "Basernas ordning",
+        "Alltid mängden protein",
+        "Alltid packningen"
+      ],
+      "why": "Markeringar kan påverka hur informationen används utan att ändra sekvensen."
+    },
+    {
+      "id": "bio-epigenetik",
+      "q": "Varför kan tätt packat DNA ge mindre RNA?",
+      "options": [
+        "Området blir svårare att nå",
+        "Alla baser omvandlas till U",
+        "DNA försvinner"
+      ],
+      "why": "Proteiner som startar avskriften behöver komma åt DNA."
+    },
+    {
+      "id": "bio-epigenetik",
+      "q": "Stänger metylering av histoner alltid av gener?",
+      "options": [
+        "Nej, positionen spelar roll",
+        "Ja, alla gener stängs av",
+        "Ja, metylgrupper förstör DNA"
+      ],
+      "why": "Olika markeringar på histoner kan ha olika effekter."
+    },
+    {
+      "id": "bio-mutation",
+      "q": "Vad innebär substitution?",
+      "options": [
+        "En bas ersätts av en annan",
+        "En kromosom försvinner",
+        "En ny bas läggs till mellan två baser"
+      ],
+      "why": "Längden är oförändrad efter ett rent basbyte."
+    },
+    {
+      "id": "bio-mutation",
+      "q": "Vilken ändring mitt i en kodande del förskjuter normalt läsramen?",
+      "options": [
+        "Två baser tas bort",
+        "Tre baser läggs till",
+        "En bas byts ut"
+      ],
+      "why": "Två är inte delbart med tre. Efteråt grupperas baserna på ett nytt sätt."
+    },
+    {
+      "id": "bio-mutation",
+      "q": "Vilken förändring kan ärvas av ett barn?",
+      "options": [
+        "En variant i spermien som befruktar ägget",
+        "En variant enbart i en hudcell",
+        "En variant enbart i en muskelcell"
+      ],
+      "why": "Det är DNA i de deltagande könscellerna som förs vidare vid befruktningen."
+    },
+    {
+      "id": "bio-kromosom",
+      "q": "Vad betyder trisomi 18?",
+      "options": [
+        "Tre exemplar av kromosom 18",
+        "Totalt 18 kromosomer",
+        "18 extra kromosomer"
+      ],
+      "why": "Siffran anger vilken kromosom som finns i tre exemplar."
+    },
+    {
+      "id": "bio-kromosom",
+      "q": "Vilken beteckning visar en enda X-kromosom och ingen andra könskromosom?",
+      "options": [
+        "45,X",
+        "47,XXY",
+        "46,XX"
+      ],
+      "why": "44 autosomer plus en X-kromosom ger 45."
+    },
+    {
+      "id": "bio-kromosom",
+      "q": "En bit flyttar till en annan kromosom. Vad kallas det?",
+      "options": [
+        "Translokation",
+        "Substitution",
+        "Translation"
+      ],
+      "why": "Vid translokation byter kromosommaterial plats. Translation bygger en aminosyrakedja."
+    },
+    {
+      "id": "bio-mendel",
+      "q": "Vad kallas olika varianter av samma gen?",
+      "options": [
+        "Alleler",
+        "Histoner",
+        "Ribosomer"
+      ],
+      "why": "Varianterna finns på motsvarande ställe, locus, på homologa kromosomer."
+    },
+    {
+      "id": "bio-mendel",
+      "q": "Vilket par har samma fenotyp men olika genotyper i blommodellen?",
+      "options": [
+        "BB och Bb",
+        "Bb och bb",
+        "BB och bb"
+      ],
+      "why": "B räcker för lila färg. Bara bb ger vitt."
+    },
+    {
+      "id": "bio-mendel",
+      "q": "En vit avkomma har två lila föräldrar. Vilka är deras genotyper här?",
+      "options": [
+        "Bb och Bb",
+        "BB och BB",
+        "BB och Bb"
+      ],
+      "why": "Båda måste kunna ge b men har också B eftersom de är lila."
+    },
+    {
+      "id": "bio-mono",
+      "q": "Vilka alleler kan en könscell från en Bb-planta få vid detta locus?",
+      "options": [
+        "Antingen B eller b",
+        "Alltid Bb",
+        "Alltid B"
+      ],
+      "why": "Vid meios skiljs de två allelerna åt."
+    },
+    {
+      "id": "bio-mono",
+      "q": "Vilken andel blir vit vid Bb × bb?",
+      "options": [
+        "50 %",
+        "25 %",
+        "0 %"
+      ],
+      "why": "Den andra plantan ger alltid b och den första ger b i hälften av fallen."
+    },
+    {
+      "id": "bio-mono",
+      "q": "Vilken andel av de lila avkommorna vid Bb × Bb förväntas vara Bb?",
+      "options": [
+        "2 av 3",
+        "1 av 4",
+        "1 av 2"
+      ],
+      "why": "Av de tre lila rutorna är två Bb och en BB. Den vita rutan räknas inte med."
+    },
+    {
+      "id": "bio-di",
+      "q": "Vilka kombinationer kan SsBb ge i könscellerna vid oberoende fördelning?",
+      "options": [
+        "SB, Sb, sB och sb",
+        "Ss och Bb",
+        "Bara SB och sb"
+      ],
+      "why": "Varje könscell får en bokstav från varje gen."
+    },
+    {
+      "id": "bio-di",
+      "q": "Hur stor är sannolikheten för ssbb vid SsBb × SsBb?",
+      "options": [
+        "1/16",
+        "3/16",
+        "9/16"
+      ],
+      "why": "Sannolikheten är ¼ för ss och ¼ för bb. Multiplicera dem."
+    },
+    {
+      "id": "bio-di",
+      "q": "Vid SsBb × ssbb får hälften lång svans och hälften vit päls. Hur många får båda i snitt?",
+      "options": [
+        "1 av 4",
+        "1 av 2",
+        "1 av 16"
+      ],
+      "why": "Den första föräldern ger sb i en fjärdedel av fallen. Den andra ger alltid sb."
+    }
+  ],
+  "maps": [
+    {
+      "id": "bio-home",
+      "title": "Genetik · Biologi",
+      "desc": "Tankekarta över genetiken"
+    }
+  ],
+  "extra": [
+    {
+      "id": "bio-quiz",
+      "title": "Quiz · Genetik",
+      "desc": "Öva på alla avsnitt"
+    }
+  ]
+}
+</script>
+<!-- 4. Kapitlets egna stilar -->
+<style>
+.bio-page {
+  overflow-wrap: anywhere;
+}
+.bio-page .chapterhead p {
+  font-size: 1.13rem;
+  color: var(--accent);
+}
+.bio-page .article p {
+  max-width: 79ch;
+}
+.bio-page .article b,
+.bio-test {
+  color: var(--accent);
+  font-weight: 730;
+}
+.bio-page :is(.bio-head, .bio-intro, .bio-stage, .bio-duo) {
+  display: grid;
+  grid-template-columns: 1.28fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.bio-page .bio-stage {
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+}
+.bio-page .bio-duo {
+  grid-template-columns: 1fr 1fr;
+}
+.bio-page :is(.bio-intro, .bio-stage, .bio-head, .bio-duo) > * {
+  min-width: 0;
+}
+.bio-page figure {
+  margin: 0;
+  text-align: center;
+}
+.bio-page figure figcaption {
+  font-size: 0.89rem;
+  line-height: 1.5;
+  color: var(--muted);
+  padding: 9px 6px;
+}
+.bio-pic {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: auto;
+  max-width: 510px;
+  border-radius: 16px;
+  background: #f4f9ef;
+  color: #183a36;
+  isolation: isolate;
+}
+.bio-pic text {
+  font: 600 14px system-ui;
+  fill: #183a36;
+}
+.bio-pic [role='button'] {
+  cursor: pointer;
+  outline-offset: -1px;
+}
+.bio-pic [role='button']:is(:focus, :hover) text {
+  fill: #4c31a4;
+  text-decoration: underline;
+}
+.bio-page .bio-head .bio-pic,
+.bio-branch .bio-pic {
+  background: none;
+}
+.bio-map {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  position: relative;
+  align-items: start;
+}
+.bio-map > strong {
+  grid-column: 1/-1;
+  justify-self: center;
+  background: var(--nav);
+  color: white;
+  padding: 10px 32px;
+  border-radius: 40px;
+}
+.bio-branch {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 14px 20px;
+  position: relative;
+}
+.bio-branch:before {
+  content: '';
+  position: absolute;
+  top: -23px;
+  left: 50%;
+  height: 22px;
+  border-left: 2px solid #87b26c;
+}
+.bio-branch:nth-of-type(-n + 2):before {
+  top: -13px;
+  height: 12px;
+  width: 50%;
+  border-top: 2px solid #87b26c;
+}
+.bio-branch:nth-of-type(2):before {
+  left: 0;
+  border-left: none;
+  border-right: 2px solid #87b26c;
+}
+.bio-map > strong:after {
+  position: absolute;
+  left: 50%;
+  top: 46px;
+  content: '';
+  height: 11px;
+  border-left: 2px solid #87b26c;
+}
+.bio-branch header,
+.bio-branch a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bio-branch header span {
+  width: 64px;
+  flex-shrink: 0;
+}
+.bio-branch h3 {
+  margin: 3px 0 7px;
+}
+.bio-branch a {
+  padding: 9px 2px;
+  line-height: 1.4;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+.biology .bio-branch .num {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--accent);
+}
+.bio-branch .check {
+  margin-left: auto;
+  color: var(--accent);
+}
+.bio-lab {
+  margin: 25px 0 18px;
+  padding: 20px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.bio-lab h3 {
+  font-size: 1.28rem;
+  margin: 6px 0 18px;
+}
+.bio-lab .bio-step h3 {
+  font-size: 1.09rem;
+  margin: 8px 0;
+}
+.bio-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.bio-row label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+.bio-page select {
+  padding: 8px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  max-width: 100%;
+}
+.bio-lab .bio-info,
+.bio-page .bio-score {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 13px 15px;
+  line-height: 1.55;
+  margin-top: 12px;
+}
+.bio-page .bio-score {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.bio-lab button {
+  padding: 8px 12px;
+  font-size: 0.91rem;
+  min-height: 42px;
+}
+.bio-lab button.secondary {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.bio-lab button[aria-pressed='true'],
+.bio-lab button.secondary:hover {
+  background: var(--soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.bio-lab progress {
+  width: 100%;
+  accent-color: var(--accent);
+  height: 10px;
+}
+.bio-lab .bio-matrix {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: 4px;
+  max-width: 460px;
+  margin: 12px auto;
+  text-align: center;
+}
+.bio-lab .bio-matrix > * {
+  padding: 5px 0;
+  align-content: center;
+  border-radius: 8px;
+  font-size: clamp(12px, 2.7vw, 15px);
+}
+.bio-lab .bio-matrix > span {
+  color: var(--accent);
+  font-weight: 700;
+}
+.bio-lab .bio-matrix button.secondary {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.bio-lab .bio-matrix button[aria-pressed='true'] {
+  border: 2px solid var(--accent);
+  background: var(--soft);
+}
+.bio-matrix svg {
+  width: 42px;
+  display: block;
+  margin: auto;
+}
+.bio-page .bio-codons {
+  display: flex;
+  gap: 5px;
+  margin: 7px 0 14px;
+  flex-wrap: wrap;
+}
+.bio-codons span {
+  background: var(--paper);
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 17px;
+}
+.bio-codons span.bio-chg {
+  border: 2px solid var(--accent);
+  background: var(--soft);
+  padding: 5px 9px;
+}
+.bio-codons small {
+  display: block;
+  font: 600 12px system-ui;
+  color: var(--muted);
+}
+.bio-lab .bio-base {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  text-align: center;
+  margin: 14px 0;
+}
+.bio-base span {
+  padding: 10px 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-weight: bold;
+}
+.bio-base .bio-next {
+  outline: 2px solid var(--accent);
+}
+.bio-lab .bio-ring text {
+  font-size: 13px;
+}
+.bio-lab .bio-ring text.bio-center {
+  font-size: 21px;
+  font-weight: 800;
+}
+.bio-page .quizoptions {
+  margin: 16px 0;
+}
+.bio-page .notes textarea {
+  margin-top: 12px;
+}
+.bio-lab .bio-legend {
+  font-size: 0.89rem;
+  color: var(--muted);
+}
+@media (max-width: 1090px) and (min-width: 851px), (max-width: 730px) {
+  .bio-page :is(.bio-intro, .bio-stage, .bio-duo) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .bio-page figure .bio-pic {
+    max-width: 400px;
+  }
+  .bio-page .bio-head {
+    grid-template-columns: 1fr;
+  }
+  .bio-head [data-bio-mini] {
+    max-width: 300px;
+    justify-self: center;
+  }
+}
+@media (max-width: 620px) {
+  .bio-lab {
+    padding: 13px 10px;
+    margin-inline: -7px;
+  }
+  .bio-map {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .bio-map .bio-branch:before {
+    width: 0;
+    height: 15px;
+    top: -16px;
+    left: 50%;
+    border: 0;
+    border-left: 2px solid #87b26c;
+  }
+  .bio-page .bio-head {
+    gap: 5px;
+  }
+  .bio-page .bio-head [data-bio-mini] {
+    max-width: 214px;
+  }
+  .bio-branch {
+    padding: 12px;
+  }
+  .bio-page .lessonfooter .actionlink {
+    max-width: 100%;
+  }
+  .bio-page .quiztop label {
+    width: 100%;
+  }
+  .bio-page #bio-filter {
+    width: 100%;
+  }
+  .bio-lab .bio-matrix {
+    gap: 2px;
+  }
+  .bio-page .bio-step p {
+    margin: 6px 0;
+  }
+}
+@media print {
+  .bio-row,
+  .bio-test,
+  .bio-lab button:not(.bio-matrix button) {
+    display: none;
+  }
+  .bio-lab,
+  figure {
+    break-inside: avoid;
+  }
+}
+.bio-lab .bio-matrix {
+  width: 100%;
+}
+.bio-map {
+  align-items: stretch;
+}
+.bio-branch:nth-of-type(-n + 2):before {
+  width: calc(50% + 13px);
+}
+.bio-branch:nth-of-type(2):before {
+  left: -13px;
+}
+@media (max-width: 620px) {
+  .bio-map .bio-branch:nth-of-type(-n + 2):before {
+    width: 0;
+    left: 50%;
+  }
+}
+.bio-page,
+#biologi-course,
+#portal {
+  scroll-margin-block-start: 90px;
+}
+.bio-map > strong:after {
+  width: 26px;
+  margin-left: -13px;
+  border: 0;
+  border-bottom: 2px solid #87b26c;
+  background: linear-gradient(to right, transparent 12px, #87b26c 12px 14px, transparent 14px);
+}
+.bio-branch:nth-of-type(-n + 2):before {
+  width: 50%;
+}
+.bio-branch:nth-of-type(2):before {
+  left: 0;
+}
+@media (max-width: 620px) {
+  .bio-map > strong:after {
+    display: none;
+  }
+  .bio-map .bio-branch:nth-of-type(-n + 2):before {
+    width: 0;
+    left: 50%;
+  }
+}
+
+</style>
+<!-- 5. Bilder, modeller och quiz -->
+<script>
+(() => {
+  'use strict';
+  const { $, $$, D, shuffle } = document.currentScript.portal;
+  const ink = '#193e39',
+    green = '#318662',
+    mint = '#bfe8c7',
+    blue = '#3776aa',
+    sky = '#b1dcf5',
+    gold = '#efae46',
+    rose = '#eb8c88',
+    purple = '#8059b1',
+    lav = '#dac8f4',
+    white = '#fff';
+  const rep = (n, fn) => Array.from({ length: n }, (_, i) => fn(i)).join('');
+  const path = (d, c = ink, w = 2, f = 'none', extra = '') =>
+    `<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+  const line = (x, y, X, Y, c, w) => path(`M${x} ${y}L${X} ${Y}`, c, w);
+  const circle = (x, y, r, f, s = 'none', w = 1.6) =>
+    `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+  const box = (x, y, w, h, f, s = 'none', r = 6) =>
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="1.5"/>`;
+  const txt = (x, y, str, size = 14, anchor = 'middle') =>
+    `<text x="${x}" y="${y}" text-anchor="${anchor}" style="font-size:${size}px">${str}</text>`;
+  const group = (x, y, scale, body, ang = 0) =>
+    `<g transform="translate(${x} ${y}) rotate(${ang}) scale(${scale})">${body}</g>`;
+  const arrow = (x, y, X, Y, c = ink, w = 1.6) =>
+    line(x, y, X, Y, c, w) +
+    group(X, Y, 1, path('M-7 -3L0 0 -7 3', c, w), (Math.atan2(Y - y, X - x) * 180) / Math.PI);
+  const label = (s, x, y, X, Y, off = 0) => txt(x, y, s) + arrow(x + off, y + (Y > y ? 6 : -15), X, Y);
+  const pic = (body, title, h = 230, w = 360) =>
+    `<svg class="bio-pic" viewBox="0 0 ${w} ${h}" role="${body.includes('role="button"') ? 'group' : 'img'}" aria-label="${title}">${body}</svg>`;
+  const hit = (i, name, body) =>
+    `<g role="button" data-choice="${i}" tabindex="0" aria-label="${name}">${body}</g>`;
+  const colors = { A: '#a9e3bc', T: '#fec484', U: '#fec484', G: '#b2d8fa', C: '#e2c6fc' };
+  const base = (x, y, b) =>
+    box(x - 12, y - 13, 24, 26, colors[b] || white, ink, 5) + txt(x, y + 5, b, 16);
+  const chain = (s, x, y, d = 29) => [...s].map((b, i) => base(x + i * d, y, b)).join('');
+  const balls = (pts) =>
+    pts
+      .slice(1)
+      .map(([x, y], i) => line(...pts[i], x, y, ink, 3))
+      .join('') +
+    pts.map(([x, y], i) => circle(x, y, 10, [gold, rose, sky, mint, lav][i % 5], ink)).join('');
+  const nucleus =
+    circle(0, 0, 45, lav, purple, 3) +
+    circle(0, 0, 40, 'none', purple, 1) +
+    path('M-30 -9Q-14 -36 2 -19T31 -4M-23 23Q-32 -6 -7 10T26 14M-20 1Q-9 -16 3 3T23 1', purple, 2.4) +
+    circle(12, -15, 9, purple);
+  const mito =
+    path('M-31 0C-34 -21 19 -21 28 -7C45 17 -29 25 -31 0Z', '#9a6127', 2, '#ffd289') +
+    path('M-25 0Q-20 -17 -14 0T-4 0T6 0T16 0L23 3', '#ad6828', 2.4);
+  const ribo =
+    path('M-70 2C-86 -28 -55 -71 -20 -64C23 -93 82 -49 69 2Q5 16 -70 2Z', purple, 2.5, lav) +
+    path('M-59 13Q-65 46 -20 47Q55 56 60 13Z', purple, 2.5, '#b495df');
+  const helix = (w = 240, r = 32) => {
+    const xy = (i, k) => [(i * w) / 80, k * r * Math.cos((i * Math.PI) / 20)];
+    return (
+      rep(21, (i) => line(...xy(i * 4, 1), ...xy(i * 4, -1), [gold, green, rose, purple][i % 4], 4)) +
+      [1, -1]
+        .map((k) => path('M' + rep(81, (i) => xy(i, k).join(' ') + ' '), k > 0 ? blue : green, 5))
+        .join('')
+    );
+  };
+  const chrom = (c = purple) =>
+    path('M-23 -52C-19 -14 20 9 23 60M23 -52C19 -14 -20 9 -23 60', c, 19) +
+    circle(0, -2, 7, '#ffde87', ink);
+  const flower = (lila = true) =>
+    path('M0 5Q-4 28 1 43', green, 4) +
+    path('M0 34Q8 10 24 19Q20 33 0 34Z', green, 1, mint) +
+    rep(5, (i) => group(0, 0, 1, circle(0, -14, 12, lila ? '#b990ef' : white, purple), 72 * i)) +
+    circle(0, 0, 7, gold, ink);
+  const beast = (short, brown) =>
+    path(short ? 'M-19 0Q-26 -1 -26 -8' : 'M-19 0Q-46 -7 -36 10T-49 14', '#966446', 3) +
+    path('M-16 7v11M8 7v11', '#875636', 4) +
+    box(-23, -10, 40, 25, brown ? '#bb8059' : white, '#764c39', 13) +
+    circle(14, -7, 14, brown ? '#bb8059' : white, '#764c39') +
+    circle(7, -18, 6, '#efb9a2', '#764c39') +
+    circle(19, -10, 2.4, ink) +
+    circle(28, -5, 2.6, ink);
+  const cellBody =
+    path('M53 109C60 39 164 25 245 54S334 160 254 183S36 203 53 109Z', green, 4, '#d7f0dc') +
+    group(144, 112, 1, nucleus) +
+    group(235, 77, 0.86, mito, -12) +
+    group(108, 167, 0.62, mito, 15) +
+    rep(3, (i) => path(`M195 ${125 + i * 10}q26 16 54 1`, green, 4)) +
+    [
+      [91, 100],
+      [113, 58],
+      [184, 69],
+      [211, 112],
+      [221, 107],
+      [233, 115],
+      [270, 116],
+      [207, 132],
+      [230, 144],
+      [197, 169],
+      [82, 132],
+      [160, 166],
+    ]
+      .map((p) => group(...p, 0.068, ribo))
+      .join('');
+  const parts = [
+    [
+      'Cellkärna',
+      67,
+      23,
+      115,
+      78,
+      'Här finns större delen av cellens DNA. I kärnan kan en gen skrivas av.',
+    ],
+    [
+      'Mitokondrie',
+      270,
+      24,
+      242,
+      59,
+      'Här bildas mycket av cellens ATP. Vecken på insidan ger en stor yta för energiomvandlingen.',
+    ],
+    [
+      'Ribosom',
+      312,
+      65,
+      228,
+      103,
+      'Den lilla lila pricken bygger proteiner. I förstoringen ser du en grön arbetskopia mellan ribosomens två delar. Kopian heter mRNA. Kulorna är byggstenar som kopplas ihop till en kedja.',
+    ],
+    ['Cellmembran', 72, 219, 67, 161, 'Membranet avgränsar cellen och reglerar transporten in och ut.'],
+    [
+      'Cytoplasma',
+      273,
+      219,
+      268,
+      152,
+      'Här utanför kärnan finns bland annat fria ribosomer och mitokondrier.',
+    ],
+  ];
+  function cell(i = -1) {
+    return (
+      cellBody +
+      parts
+        .map(([s, x, y, X, Y], j) =>
+          hit(
+            j,
+            s,
+            (i === j
+              ? box(x - 6 - s.length * 4.1, y - 17, 12 + s.length * 8.2, 23, '#fff2a1')
+              : box(x - 6 - s.length * 4.1, y - 17, 12 + s.length * 8.2, 23, 'transparent')) +
+              label(s, x, y, X, Y),
+          ),
+        )
+        .join('') +
+      (i === 2 ? circle(221, 107, 9, 'none', ink, 2) : '')
+    );
+  }
+  const nuc = () =>
+    circle(65, 110, 23, '#f9d793', ink) +
+    txt(65, 115, 'P', 17) +
+    line(88, 110, 114, 110) +
+    path('M114 94L148 74 182 97 170 142 122 142Z', ink, 2, mint) +
+    line(179, 110, 209, 110) +
+    box(210, 86, 88, 49, colors.A, ink) +
+    txt(254, 117, 'A', 21) +
+    label('Fosfat', 53, 46, 62, 81) +
+    label('Deoxiribos', 149, 192, 149, 148) +
+    label('Kvävebas', 272, 46, 259, 81) +
+    path('M34 154v10h77M186 164h129v-10', ink, 1.3);
+  const hist = (tight = false) => {
+    const n = 5,
+      d = tight ? 41 : 65,
+      start = 180 - 2 * d;
+    return (
+      line(19, 111, 341, 111, blue, 4) +
+      rep(n, (i) =>
+        group(
+          start + i * d,
+          111,
+          1,
+          circle(0, 0, 19, lav, purple) +
+            path('M-20 -3C-22 25 26 19 19 -4Q15 -16 -18 -9Q-32 1 8 4L20 2', blue, 3.8),
+        ),
+      ) +
+      label('Histoner', 97, 43, start + d, 88) +
+      label('DNA', 277, 45, 310, 105) +
+      label('Nukleosom', 181, 195, 180, 136)
+    );
+  };
+  const mrna = path('M23 142Q45 125 77 137H289Q305 140 337 126', green, 6);
+  const transfer = path('M0 0v15l-12 6 12 7 12 -7 -12 -6M0 28v21M-16 49h32', blue, 5);
+  const ribScene = (i = 0) =>
+    group(177, 134, 1.04, ribo) +
+    mrna +
+    group(177, 68, 1, transfer) +
+    circle(177, 65, 10, gold, ink) +
+    label('tRNA', 74, 42, 158, 87) +
+    label('Aminosyra', 246, 31, 187, 57) +
+    label('Ribosom', 303, 71, 247, 101) +
+    label('mRNA', 58, 196, 74, 144) +
+    label('rRNA', 255, 206, 222, 171) +
+    (i
+      ? circle(
+          ...[
+            [0, 0, 0],
+            [75, 137, 10],
+            [177, 92, 32],
+            [215, 164, 11],
+          ][i],
+          'none',
+          ink,
+          2,
+        )
+      : '');
+  const folded = () =>
+    balls([
+      [50, 105],
+      [71, 105],
+      [92, 105],
+      [113, 105],
+      [134, 105],
+    ]) +
+    arrow(155, 105, 192, 105) +
+    balls([
+      [216, 82],
+      [214, 104],
+      [226, 122],
+      [247, 125],
+      [267, 116],
+      [273, 95],
+      [265, 75],
+      [245, 69],
+    ]) +
+    label('Aminosyra', 64, 46, 52, 89) +
+    label('Peptidbindning', 115, 177, 102, 111) +
+    txt(250, 177, 'Veckad kedja');
+  const exon = (bits) => {
+    let x = (360 - bits.reduce((n, t) => n + (t[0] === 'I' ? 53 : 68), 0)) / 2;
+    return bits
+      .map((t) => {
+        let intr = t[0] === 'I',
+          w = intr ? 62 : 68,
+          res =
+            box(x, 91, w, intr ? 27 : 42, intr ? '#f8cea4' : mint, ink, 4) +
+            txt(x + w / 2, intr ? 109 : 117, t, 12.7);
+        x += w;
+        return res;
+      })
+      .join('');
+  };
+  const exons = ['Exon 1', 'Intron 1', 'Exon 2', 'Intron 2', 'Exon 3'];
+  const paired = (s = 'ATGCATGC', y = 80) =>
+    chain(s, 79, y) +
+    chain(comp(s), 79, y + 54) +
+    rep(s.length, (i) => line(79 + i * 29, y + 14, 79 + i * 29, y + 39, blue, 1.6)) +
+    txt(45, y + 5, '5′') +
+    txt(315, y + 5, '3′') +
+    txt(45, y + 59, '3′') +
+    txt(315, y + 59, '5′');
+  function comp(s) {
+    return [...s].map((b) => ({ A: 'T', T: 'A', G: 'C', C: 'G' })[b]).join('');
+  }
+  const locus = () =>
+    [0, 1]
+      .map((i) =>
+        group(
+          140 + 80 * i,
+          115,
+          1,
+          box(-14, -63, 28, 125, i ? sky : lav, ink, 14) +
+            box(-15, -21, 30, 26, '#ffe899', ink) +
+            txt(0, -2, i ? 'b' : 'B', 17),
+        ),
+      )
+      .join('') +
+    label('Samma locus', 180, 25, 156, 91) +
+    arrow(185, 31, 207, 91) +
+    txt(180, 206, 'Homologa kromosomer');
+  const figs = {
+    cell: [cell(), 'Klicka på namnen i bilden för att undersöka delarna i modellen nedan.'],
+    dna: [
+      group(36, 111, 1, helix(288)) +
+        box(130, 61, 97, 100, 'none', ink) +
+        label('Gen', 179, 31, 179, 56) +
+        txt(180, 196, 'DNA med ett markerat avsnitt'),
+      'En gen utgör bara en del av den långa DNA-molekylen.',
+    ],
+    baser: [nuc(), 'En nukleotid med basen adenin. Femhörningen är sockret.'],
+    kromatin: [hist(), 'DNA i blått, lindat runt grupper av histoner i lila.'],
+    protein: [
+      folded(),
+      'En kedja veckas när olika delar påverkar varandra. Bara några byggstenar visas.',
+    ],
+    rna: [ribScene(), 'mRNA löper mellan ribosomens två delar. tRNA bär den gula aminosyran.'],
+    replikation: [
+      path('M33 53L165 108H330', blue, 5) +
+        path('M33 177L165 122H330', blue, 5) +
+        rep(9, (i) => line(184 + i * 17, 110, 184 + i * 17, 120, ink, 1)) +
+        circle(165, 115, 16, gold, ink) +
+        arrow(45, 76, 131, 110, green, 5) +
+        arrow(131, 121, 99, 134, green, 5) +
+        arrow(82, 141, 46, 155, green, 5) +
+        label('Helikas', 190, 40, 170, 94) +
+        label('Nya fragment', 152, 201, 97, 140) +
+        label('Gammalt DNA', 290, 69, 281, 102),
+      'Gaffeln öppnas åt höger. De gröna pilarna visar i vilken riktning nytt DNA växer.',
+    ],
+    transkription: [
+      chain('TACCGAAAA', 64, 75) +
+        chain('AUGGCUUUU', 64, 135) +
+        label('DNA-mall', 115, 31, 118, 57) +
+        label('RNA', 181, 203, 181, 154) +
+        txt(30, 80, '3′') +
+        txt(328, 80, '5′') +
+        txt(30, 140, '5′') +
+        txt(328, 140, '3′'),
+      'Läs uppifrån och ner i varje par. Ett A på mallen ger U i kopian.',
+    ],
+    splitsning: [
+      group(0, -36, 1, exon(exons)) +
+        arrow(180, 109, 180, 143) +
+        group(0, 60, 1, exon(exons.filter((t) => t[0] === 'E'))) +
+        txt(180, 34, 'Pre-mRNA') +
+        txt(180, 216, 'Färdigt mRNA'),
+      'De orange bitarna klipps bort. Exonerna behåller sin inbördes ordning.',
+    ],
+    translation: [ribScene(), 'Samma ribosom som i cellbilden, nu förstorad.'],
+    reglering: [
+      group(22, 134, 1, helix(316, 17)) +
+        box(107, 83, 56, 40, gold, ink, 15) +
+        label('Transkriptionsfaktor', 113, 46, 131, 79) +
+        label('DNA', 269, 206, 256, 157),
+      'Ett reglerande protein binder till ett område på DNA.',
+    ],
+    epigenetik: [
+      paired() +
+        circle(166, 49, 13, gold, ink) +
+        line(166, 62, 166, 68) +
+        txt(166, 54, 'M') +
+        txt(250, 35, 'Metylgrupp') +
+        arrow(216, 41, 182, 47) +
+        label('Samma baspar', 190, 197, 166, 151),
+      'M markerar en metylgrupp på cytosin. C parar fortfarande med G.',
+    ],
+    mutation: [
+      chain('ATGGCTTTT', 64, 76) +
+        chain('ATGGCTTTC', 64, 145) +
+        arrow(296, 95, 296, 125) +
+        txt(180, 37, 'Kodande DNA före bytet') +
+        label('T ersätts med C', 243, 201, 293, 163),
+      'En enda bas byts. Använd modellen för att se om aminosyran ändras.',
+    ],
+    kromosom: [
+      group(94, 105, 0.85, chrom()) +
+        group(178, 105, 0.85, chrom()) +
+        group(262, 105, 0.85, chrom(blue)) +
+        label('Ett extra exemplar', 243, 24, 248, 48) +
+        txt(180, 199, 'Trisomi · tre kromosomer'),
+      'Varje X visar en kopierad kromosom. Här visas bara en sorts kromosom.',
+    ],
+    mendel: [locus(), 'B och b är olika alleler på samma plats i paret.'],
+    mono: [
+      group(104, 101, 1.5, flower()) +
+        group(252, 101, 1.5, flower(false)) +
+        txt(104, 199, 'BB eller Bb') +
+        txt(252, 199, 'bb') +
+        txt(104, 38, 'Lila') +
+        txt(252, 38, 'Vit'),
+      'Två genotyper kan ge samma lila färg.',
+    ],
+    di: [
+      group(104, 116, 1.7, beast(true, true)) +
+        group(264, 116, 1.7, beast(false, false)) +
+        label('Kort', 62, 47, 63, 94) +
+        label('Lång', 212, 52, 204, 117) +
+        txt(101, 188, 'SsBb') +
+        txt(263, 188, 'ssbb'),
+      'I exemplet styr en gen svansens längd och en annan pälsens färg.',
+    ],
+  };
+  $$('[data-bio-fig]').forEach((f) => {
+    let [body, cap] = figs[f.dataset.bioFig];
+    f.innerHTML = pic(body, cap) + '<figcaption>' + cap + '</figcaption>';
+  });
+  const minis = {
+    cell: cellBody,
+    rna: group(177, 128, 1.4, ribo) + mrna,
+    mutation: group(40, 108, 1.1, helix()),
+    mendel: group(180, 100, 2.6, flower()),
+    hero: '',
+  };
+  minis.hero =
+    group(-28, -13, 0.82, cellBody) +
+    group(230, 96, 1.02, flower()) +
+    group(298, 110, 1.17, flower(false)) +
+    group(53, 184, 1.07, helix(247, 23));
+  $$('[data-bio-mini]').forEach((el) => (el.innerHTML = pic(minis[el.dataset.bioMini], 'Genetik')));
+
+  // Gemensamma kontroller
+  const lab = (k) => $('[data-bio-lab="' + k + '"]');
+  const add = (el, h) => el.insertAdjacentHTML('beforeend', h);
+  const btn = (t, v, sec = true) =>
+    `<button type="button" class="${sec ? 'secondary' : ''}" data-do="${v}">${t}</button>`;
+  const row = (h) => '<div class="bio-row">' + h + '</div>';
+  const info = (h) => '<div class="bio-info" aria-live="polite">' + h + '</div>';
+  const select = (name, arr, init) =>
+    `<label>${name}<select>${arr.map((t) => '<option ' + (t === init ? 'selected' : '') + '>' + t + '</option>').join('')}</select></label>`;
+  function clickable(el, fn) {
+    el.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-choice]');
+      if (t) fn(+t.dataset.choice);
+    });
+    el.addEventListener('keydown', (e) => {
+      if (e.target.matches('[data-choice]') && ['Enter', ' '].includes(e.key)) {
+        e.preventDefault();
+        fn(+e.target.dataset.choice);
+      }
+    });
+  }
+  function choose(k, names, draw, initial = 0) {
+    const el = lab(k);
+    add(el, row(names.map((s, i) => btn(s, i)).join('')) + '<div class="bio-view"></div>');
+    const render = (i) => {
+      el.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+      el.querySelector('.bio-view').innerHTML = draw(i);
+    };
+    el.querySelectorAll('button').forEach((b, i) => (b.onclick = () => render(i)));
+    clickable(el, render);
+    render(initial);
+    return render;
+  }
+  const focusPart = choose(
+    'cell',
+    parts.map((p) => p[0]),
+    (i) => {
+      const simpleRib =
+        group(175, 133, 1.12, ribo) +
+        line(39, 142, 313, 142, green, 5) +
+        balls([
+          [160, 88],
+          [149, 69],
+          [166, 52],
+          [153, 32],
+        ]) +
+        label('Växande kedja', 252, 34, 180, 51) +
+        label('Ribosom', 284, 76, 241, 98) +
+        label('Arbetskopia', 72, 196, 82, 149);
+      const images = [
+        group(180, 113, 1.53, nucleus) + label('DNA', 277, 45, 215, 100),
+        group(180, 118, 2.95, mito) + label('Veckat membran', 143, 41, 169, 102),
+        simpleRib,
+        rep(
+          13,
+          (j) =>
+            circle(33 + j * 24, 84, 8, mint, green) +
+            circle(33 + j * 24, 141, 8, mint, green) +
+            line(33 + j * 24, 94, 33 + j * 24, 131, green, 5),
+        ) +
+          box(161, 66, 38, 95, lav, ink, 16) +
+          arrow(180, 45, 180, 185) +
+          txt(180, 209, 'Transport genom membranet'),
+        cellBody + label('Cytoplasma', 273, 219, 268, 152),
+      ];
+      return (
+        '<div class="bio-stage">' +
+        pic(images[i], parts[i][0]) +
+        '<div><b>' +
+        parts[i][0] +
+        '</b><p>' +
+        parts[i][5] +
+        '</p></div></div>'
+      );
+    },
+    2,
+  );
+  clickable($('[data-bio-fig="cell"]'), (i) => {
+    focusPart(i);
+    lab('cell').scrollIntoView({ block: 'center', behavior: 'instant' });
+  });
+  function steps(k, arr) {
+    const el = lab(k);
+    let i = 0,
+      timer;
+    add(
+      el,
+      '<div class="bio-stage"><div></div><div class="bio-step" aria-live="polite"></div></div><progress aria-label="Steg"></progress>' +
+        row(
+          btn('← Bakåt', 'back') +
+            btn('Nästa steg →', 'next', false) +
+            btn('Spela upp', 'play') +
+            btn('Börja om', 'reset'),
+        ),
+    );
+    const [back, next, play, reset] = el.querySelectorAll('button'),
+      bar = el.querySelector('progress');
+    bar.max = arr.length;
+    function stop() {
+      clearInterval(timer);
+      timer = null;
+      play.textContent = 'Spela upp';
+    }
+    function render() {
+      const [title, desc, art] = arr[i];
+      bar.value = i + 1;
+      el.querySelector('.bio-stage>div').innerHTML = pic(art, title);
+      el.querySelector('.bio-step').innerHTML =
+        `<div class="eyebrow">Steg ${i + 1} av ${arr.length}</div><h3>${title}</h3><p>${desc}</p>`;
+      back.disabled = !i;
+      next.disabled = i === arr.length - 1;
+      if (next.disabled) stop();
+    }
+    next.onclick = () => {
+      stop();
+      i++;
+      render();
+    };
+    back.onclick = () => {
+      stop();
+      i--;
+      render();
+    };
+    reset.onclick = () => {
+      stop();
+      i = 0;
+      render();
+    };
+    play.onclick = () => {
+      if (timer) return stop();
+      if (i === arr.length - 1) i = 0;
+      render();
+      play.textContent = 'Pausa';
+      timer = setInterval(() => {
+        if (el.closest('section').hidden || document.hidden) return stop();
+        i++;
+        render();
+      }, 5900);
+    };
+    window.addEventListener('hashchange', stop);
+    render();
+  }
+  steps('dna', [
+    [
+      'Cellen',
+      'Titta på den stora lila kärnan. Vi ska följa en liten del av materialet i den.',
+      cellBody + circle(144, 112, 53, 'none', ink, 2) + label('Cellkärna', 67, 23, 112, 65),
+    ],
+    [
+      'Cellkärnan',
+      'Här finns långa DNA-molekyler. Varje tråd i bilden föreställer DNA som är packat med proteiner.',
+      group(180, 115, 2, nucleus) + label('Kromatin', 53, 46, 124, 98),
+    ],
+    [
+      'En kromosom',
+      'Vi zoomar in på en kromosom. För tydlighetens skull visas den tätt packad före kopiering. Det markerade området innehåller en gen.',
+      box(145, 24, 64, 181, lav, purple, 31) +
+        rep(12, (j) => path(`M155 ${47 + j * 12}q20 13 44 0`, purple, 3)) +
+        box(141, 77, 73, 30, gold, ink) +
+        txt(275, 65, 'Gen') +
+        arrow(270, 71, 219, 90),
+    ],
+    [
+      'En bit DNA',
+      'Den markerade genen består av många små byggstenar. En sådan byggsten heter nukleotid.',
+      figs.dna[0],
+    ],
+    [
+      'En nukleotid',
+      'A är en av fyra möjliga baser. I nästa avsnitt får du pröva vilken bas som passar mitt emot A.',
+      nuc(),
+    ],
+  ]);
+  {
+    let seq = 'ACTGGA',
+      given = '',
+      tip = 'Välj basen som passar mitt emot A.';
+    const el = lab('baser');
+    add(
+      el,
+      pic(
+        txt(180, 28, 'Vätebindningar mellan baser') +
+          ['AT', 'CG']
+            .map((pair, i) => {
+              let y = 68 + 56 * i;
+              return (
+                line(86, y, 105, y, green, 3) +
+                line(259, y, 274, y, green, 3) +
+                base(111, y, pair[0]) +
+                base(249, y, pair[1]) +
+                rep(i + 2, (j) =>
+                  path(
+                    `M126 ${y + (j - (1 + i) / 2) * 8}h108`,
+                    blue,
+                    2,
+                    'none',
+                    'stroke-dasharray="4 4"',
+                  ),
+                ) +
+                txt(312, y + 5, i + 2 + ' st')
+              );
+            })
+            .join('') +
+          line(86, 49, 86, 143, green, 5) +
+          line(274, 49, 274, 143, green, 5) +
+          txt(180, 175, 'Socker och fosfat') +
+          arrow(118, 164, 88, 143) +
+          arrow(242, 164, 272, 143),
+        'A och T har två vätebindningar. C och G har tre.',
+        189,
+      ),
+    );
+    add(
+      el,
+      '<div class="bio-legend">Mall 3′ → 5′ · Bygg den undre strängen 5′ → 3′</div><div class="bio-base"></div>' +
+        row([...'ATCG'].map((b) => btn(b, b)).join('') + btn('Ångra', 'undo') + btn('Ny följd', 'new')) +
+        info(''),
+    );
+    function render() {
+      el.querySelector('.bio-base').innerHTML =
+        [...seq]
+          .map((b) => '<span style="color:#193e39;background:' + colors[b] + '">' + b + '</span>')
+          .join('') +
+        rep(6, (i) => `<span class="${i === given.length ? 'bio-next' : ''}">${given[i] || '?'}</span>`);
+      el.querySelector('.bio-info').textContent = tip;
+      el.querySelectorAll('button').forEach(
+        (b, i) => (b.disabled = i < 4 ? given.length === 6 : i === 4 && !given.length),
+      );
+    }
+    el.onclick = (e) => {
+      const b = e.target.dataset.do;
+      if (!b) return;
+      if (b === 'new') {
+        seq = rep(6, () => 'ACGT'[Math.floor(Math.random() * 4)]);
+        given = '';
+        tip = 'Börja under ' + seq[0] + '.';
+      } else if (b === 'undo') {
+        given = given.slice(0, -1);
+        tip = 'Välj en bas igen.';
+      } else if (b === comp(seq)[given.length]) {
+        given += b;
+        tip =
+          given.length === 6
+            ? 'Klart! 5′–' + given + '–3′ passar hela mallen.'
+            : 'Rätt! Nästa bas i mallen är ' + seq[given.length] + '.';
+      } else
+        tip =
+          'Titta på ' +
+          seq[given.length] +
+          '. ' +
+          ('AT'.includes(seq[given.length]) ? 'A och T hör ihop.' : 'G och C hör ihop.') +
+          ' Försök igen.';
+      render();
+    };
+    render();
+  }
+  steps('kromatin', [
+    [
+      'Dubbelhelix',
+      'Börja med en liten bit av den långa DNA-molekylen.',
+      group(35, 108, 1, helix(290)) + label('DNA', 181, 37, 181, 69),
+    ],
+    ['Nukleosomer', 'DNA lindas runt grupper av histoner. Det ser ut som pärlor på en tråd.', hist()],
+    [
+      'Tätare packning',
+      'Tråden viks i slingor. Modellen visar bara principen för packningen.',
+      rep(4, (j) =>
+        group(
+          48 + j * 75,
+          110,
+          0.85,
+          path('M-42 70Q-5 27 -30 -13C-59 -106 59 -106 30 -13Q5 27 42 70', blue, 5) +
+            rep(5, (i) => circle([-23, -31, 0, 31, 23][i], [28, -20, -78, -20, 28][i], 10, lav, purple)),
+        ),
+      ),
+    ],
+    [
+      'Inför delningen',
+      'DNA har nu också kopierats. De två systerkromatiderna sitter ihop. Varje syster innehåller sin egen DNA-molekyl.',
+      group(180, 115, 1.33, chrom()) +
+        label('Systerkromatid', 82, 28, 137, 53) +
+        label('Systerkromatid', 275, 28, 222, 53) +
+        label('Centromer', 273, 171, 193, 119),
+    ],
+  ]);
+  const enzyme = (i) =>
+    path(
+      i === 2
+        ? 'M93 85Q98 43 159 84L201 84Q255 50 267 103C317 222 51 228 93 85Z'
+        : 'M93 85Q98 43 148 81L180 117 211 81Q255 50 267 103C317 222 51 228 93 85Z',
+      green,
+      2,
+      mint,
+    ) +
+    group(180, i === 1 ? 76 : 27, 1, path('M-27 4H27L0 34Z', ink, 2, gold)) +
+    label('Aktiv yta', 68, 35, 147, 83) +
+    txt(180, 164, 'Enzym');
+  choose(
+    'protein',
+    ['Rak kedja', 'Veckat enzym', 'Molekylen binder', 'Ändrad form'],
+    (i) =>
+      pic(
+        i === 0
+          ? balls(Array.from({ length: 12 }, (_, i) => [53 + 23 * i, 110])) +
+              label('Aminosyra', 82, 41, 76, 93)
+          : enzyme(i - 1),
+        'Proteinets form',
+      ) +
+      info(
+        [
+          'Varje färgad kula föreställer en aminosyra. Ordningen påverkar hur kedjan kan veckas.',
+          'I det veckade proteinet finns en ficka där en molekyl kan binda.',
+          'Formen passar. Enzymet kan nu hjälpa en kemisk reaktion att ske.',
+          'Här har en förändring gjort fickan grundare. Molekylen kan inte binda på samma sätt. Det är ett möjligt utfall av en formändring.',
+        ][i],
+      ),
+  );
+  choose(
+    'rna',
+    ['mRNA', 'tRNA', 'rRNA'],
+    (i) =>
+      pic(ribScene(i + 1), 'RNA i ribosomen') +
+      info(
+        [
+          'Följ den gröna strängen. Ordningen på de tre baserna i varje kodon bestämmer vilken byggsten som ska komma härnäst.',
+          'Den blå bäraren passar med sitt antikodon mot mRNA och håller en aminosyra i andra änden.',
+          'Det lila området är en del av ribosomen. Båda delarna innehåller rRNA och proteiner.',
+        ][i],
+      ),
+  );
+  function fork(i) {
+    let x = [0, 125, 181, 250, 284][i],
+      sep = i ? 52 : 0;
+    const strand = (s, c) => path(`M28 ${113 + s * sep}H${x - 38}L${x} ${113 + s * 8}H332`, c, 4);
+    if (!i)
+      return (
+        paired().replaceAll('5′', 'TEMP').replaceAll('3′', '5′').replaceAll('TEMP', '3′') +
+        txt(180, 189, 'Ursprunglig dubbelsträng')
+      );
+    return (
+      strand(-1, blue) +
+      strand(1, blue) +
+      rep(Math.floor((333 - x) / 13), (j) => line(x + 8 + j * 13, 106, x + 8 + j * 13, 120, ink, 1.3)) +
+      circle(x, 113, 13, gold, ink) +
+      txt(24, 44, '3′') +
+      txt(24, 191, '5′') +
+      txt(335, 91, '5′') +
+      txt(335, 146, '3′') +
+      (i === 1
+        ? label('Helikas', 190, 34, x + 3, 95)
+        : arrow(35, 75, x - 46, 75, green, 4) +
+          txt(35, 97, '5′') +
+          txt(x - 49, 98, '3′') +
+          label('Ledande sträng', 130, 24, 97, 68)) +
+      (i === 2 ? circle(x - 46, 75, 9, green, ink) : '') +
+      (i >= 3
+        ? rep(3, (j) => arrow(79 + j * 61, 151, 35 + j * 61, 151, green, 4)) +
+          txt(36, 139, '3′') +
+          txt(201, 139, '5′') +
+          label('Släpande sträng', 152, 211, 136, 157)
+        : '') +
+      (i === 4 ? line(36, 151, 201, 151, green, 4) + circle(149, 151, 9, rose, ink) : '')
+    );
+  }
+  steps('replikation', [
+    ['Före kopieringen', 'Basparen håller ihop strängarna. Följ en liten del av molekylen.', fork(0)],
+    [
+      'Helikas öppnar',
+      'De gamla strängarna är blå. Det gula helikaset rör sig åt höger och skiljer dem åt.',
+      fork(1),
+    ],
+    [
+      'En ny sträng växer',
+      'DNA-polymeras bygger från en primer. Den gröna pilen pekar mot den växande 3′-änden. Här följer den gaffeln.',
+      fork(2),
+    ],
+    [
+      'Den andra växer i bitar',
+      'Läs de korta gröna pilarna från höger till vänster. Varje bit får en egen start. I cellen byggs de båda strängarna samtidigt.',
+      fork(3),
+    ],
+    [
+      'Ligas fogar ihop',
+      'När startstyckena ersatts med DNA förseglar ligas skarvarna. Den rosa punkten visar en skarv.',
+      fork(4),
+    ],
+    [
+      'Två DNA-molekyler',
+      'Varje molekyl har en gammal blå och en ny grön sträng. Informationen är normalt densamma i båda.',
+      [66, 157]
+        .map(
+          (y, i) =>
+            line(39, y, 321, y, i ? green : blue, 5) +
+            line(39, y + 20, 321, y + 20, i ? blue : green, 5) +
+            rep(21, (j) => line(45 + j * 13.5, y + 4, 45 + j * 13.5, y + 16, ink, 1)),
+        )
+        .join('') +
+        txt(180, 35, 'Blå = gammal') +
+        txt(180, 210, 'Grön = ny'),
+    ],
+  ]);
+  const sample = 'AUGGCUUUUUAA',
+    templateDNA = comp(sample.replaceAll('U', 'T'));
+  steps(
+    'transkription',
+    [0, 3, 6, 9, 12].map((n, i) => [
+      ['Hitta mallen', 'TAC ger AUG', 'CGA ger GCU', 'AAA ger UUU', 'ATT ger UAA'][i],
+      [
+        'RNA-polymeras har startat. Här visas bara den del av genen som vi sedan ska översätta. Läs mallen från vänster.',
+        'T binds till A, A till U och C till G. RNA växer en bas i taget. Vi visar tre åt gången för att kunna jämföra med translationen.',
+        'Fortsätt under nästa tre baser. RNA får ett U där mallen har ett A.',
+        'Tre A i rad på mallen ger tre U i rad. Följ de lodräta linjerna för att kontrollera basparen.',
+        'Övningsbiten är klar. UAA blir stopp för ribosomen senare. RNA-polymeras fortsätter normalt förbi detta kodon innan avskriften avslutas.',
+      ][i],
+      txt(180, 29, 'DNA-mall · 3′ → 5′') +
+        chain(templateDNA, 26, 71, 28) +
+        rep(n, (j) => line(26 + j * 28, 87, 26 + j * 28, 129, blue, 1.4)) +
+        chain(sample.slice(0, n), 26, 145, 28) +
+        (i < 4 ? box(11 + n * 28, 49, 86, 117, 'none', purple, 12) : '') +
+        txt(180, 195, n ? 'RNA · 5′ → 3′' : 'RNA-polymeras vid starten'),
+    ]),
+  );
+  {
+    const el = lab('splitsning');
+    let gone = new Set();
+    const render = () => {
+      const ready = gone.has(1) && gone.has(3);
+      el.querySelector('.bio-splice').innerHTML =
+        pic(
+          txt(180, 36, ready ? 'Sammanfogade exoner' : 'Pre-mRNA') +
+            exon(exons.filter((_, i) => !gone.has(i))) +
+            txt(180, 188, ready ? 'Färdigt mRNA' : 'Klipp bort båda intronerna'),
+          'Splitsning',
+        ) +
+        row(
+          (ready
+            ? btn(gone.has(2) ? 'Ta med exon 2' : 'Hoppa över exon 2', 2)
+            : [1, 3]
+                .map((i) => (gone.has(i) ? '' : btn('Klipp bort ' + exons[i].toLowerCase(), i)))
+                .join('')) + btn('Börja om', 0),
+        ) +
+        info(
+          ready
+            ? gone.has(2)
+              ? 'Alternativ splitsning ger här exon 1 och 3. Genen i DNA är fortfarande densamma.'
+              : 'Exonerna sitter ihop. Prova en annan variant där exon 2 väljs bort.'
+            : 'De orange delarna ska bort ur kopian. I cellen styr signaler i RNA var klippen görs.',
+        );
+    };
+    add(el, '<div class="bio-splice"></div>');
+    render();
+    el.onclick = (e) => {
+      if (!e.target.dataset.do) return;
+      let n = +e.target.dataset.do;
+      if (!n) gone.clear();
+      else if (gone.has(n)) gone.delete(n);
+      else gone.add(n);
+      render();
+    };
+  }
+
+  // Standardkoden i ordningen U, C, A, G
+  const bases = 'UCAG',
+    code = 'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG';
+  const aa = {
+    F: 'Fenylalanin',
+    L: 'Leucin',
+    S: 'Serin',
+    Y: 'Tyrosin',
+    '*': 'Stopp',
+    C: 'Cystein',
+    W: 'Tryptofan',
+    P: 'Prolin',
+    H: 'Histidin',
+    Q: 'Glutamin',
+    R: 'Arginin',
+    I: 'Isoleucin',
+    M: 'Metionin',
+    T: 'Treonin',
+    N: 'Asparagin',
+    K: 'Lysin',
+    V: 'Valin',
+    A: 'Alanin',
+    D: 'Asparaginsyra',
+    E: 'Glutaminsyra',
+    G: 'Glycin',
+  };
+  const read = (s) => aa[code[[...s].reduce((n, b) => n * 4 + bases.indexOf(b), 0)]];
+  const codons = sample.match(/.../g);
+  function translation(i) {
+    const n = Math.min(i, 3),
+      x = 54 + n * 84;
+    return (
+      (i < 4 ? group(x, 137, 0.66, ribo) : group(304, 115, 0.62, ribo)) +
+      line(12, 150, 347, 150, green, 5) +
+      codons
+        .map(
+          (c, j) =>
+            box(16 + j * 84, 143, 76, 28, j === n && i < 4 ? '#ffe394' : white, ink, 7) +
+            txt(54 + j * 84, 163, c, 17),
+        )
+        .join('') +
+      (i < 3
+        ? group(x, 71, 1, transfer) +
+          box(x - 28, 118, 56, 22, sky, ink) +
+          txt(x, 134, ['UAC', 'CGA', 'AAA'][i]) +
+          balls(Array.from({ length: i + 1 }, (_, j) => [x - (i - j) * 20, 62 - (i - j) * 11])) +
+          label('tRNA', x + 56, 44, x + 12, 82) +
+          label('Ribosom', x + 20, 217, x + 5, 175) +
+          txt(302, 207, 'mRNA') +
+          arrow(309, 193, 307, 175)
+        : i === 3
+          ? balls([
+              [222, 42],
+              [240, 55],
+              [260, 68],
+            ]) +
+            box(287, 89, 38, 51, rose, ink, 16) +
+            label('Frisättningsfaktor', 255, 32, 304, 83) +
+            txt(180, 209, 'Stoppkodon · UAA')
+          : balls([
+              [143, 48],
+              [164, 59],
+              [186, 53],
+            ]) +
+            txt(177, 26, 'Fri peptid') +
+            txt(180, 213, 'Tre aminosyror'))
+    );
+  }
+  steps('translation', [
+    [
+      'AUG · Metionin',
+      'Det första tRNA:t med antikodonet UAC passar mot AUG. Starten bestämmer hur resten av mRNA delas in i tregrupper.',
+      translation(0),
+    ],
+    [
+      'GCU · Alanin',
+      'Ett nytt tRNA bär alanin. Ribosomen fogar ihop metionin och alanin. Här visas bara den senast anlända bäraren.',
+      translation(1),
+    ],
+    [
+      'UUU · Fenylalanin',
+      'Nästa tRNA har antikodonet AAA. Fenylalanin blir nummer tre i kedjan. Tidigare bärare har lämnat ribosomen.',
+      translation(2),
+    ],
+    [
+      'UAA · Stopp',
+      'Ingen fjärde aminosyra ska läggas till. En frisättningsfaktor binder vid stoppkodonet.',
+      translation(3),
+    ],
+    [
+      'Kedjan lossnar',
+      'Den korta kedjan består av metionin, alanin och fenylalanin. Ribosomens delar kan nu skiljas åt och användas igen.',
+      translation(4),
+    ],
+  ]);
+  {
+    const el = lab('wheel');
+    add(
+      el,
+      '<div class="bio-stage"><div class="bio-wheel"></div><div><p>Läs från mitten och utåt. Välj tre baser i mRNA från 5′ till 3′. Hjulet markerar vägen till din kombination.</p>' +
+        row([...'AUG'].map((b, i) => select('Bas ' + (i + 1), [...bases], b)).join('')) +
+        info('') +
+        row(btn('Pröva UUC', 'UUC') + btn('Pröva UAA', 'UAA')) +
+        '</div></div>',
+    );
+    const inputs = [...el.querySelectorAll('select')];
+    const pt = (r, a) => [210 + r * Math.sin(a), 210 - r * Math.cos(a)];
+    function render() {
+      const s = inputs.map((b) => b.value).join('');
+      let out = '',
+        active = 0;
+      [4, 16, 64].forEach((n, j) => {
+        active = active * 4 + bases.indexOf(s[j]);
+        const da = (Math.PI * 2) / n,
+          r = [48, 93, 145][j],
+          R = [93, 145, 204][j];
+        out += rep(n, (i) => {
+          const a = da * i,
+            b = da * (i + 1),
+            v = bases[i % 4],
+            p = pt((r + R) / 2, (a + b) / 2);
+          return (
+            path(
+              `M${pt(r, a)}L${pt(R, a)}A${R} ${R} 0 0 1 ${pt(R, b)}L${pt(r, b)}A${r} ${r} 0 0 0 ${pt(r, a)}Z`,
+              i === active ? ink : white,
+              i === active ? 2 : 1.2,
+              i === active ? '#ffcd58' : colors[v],
+            ) + txt(p[0], p[1] + (j === 2 ? 4 : 6), v, [23, 17, 13][j])
+          );
+        });
+      });
+      el.querySelector('.bio-wheel').innerHTML = pic(
+        out +
+          circle(210, 210, 47, ink) +
+          `<text class="bio-center" style="fill:white" x="210" y="217" text-anchor="middle">${s}</text>`,
+        'Kodonhjul för ' + s,
+        420,
+        420,
+      ).replace('bio-pic', 'bio-pic bio-ring');
+      el.querySelector('.bio-info').innerHTML =
+        '<b>' +
+        s +
+        ' → ' +
+        read(s) +
+        '</b><br>' +
+        (read(s) === 'Stopp'
+          ? 'Avslutar translationen. Ingen aminosyra läggs till.'
+          : s === 'AUG'
+            ? 'Det vanliga startkodonet. AUG kan också ange metionin inne i en kedja.'
+            : 'Byt den tredje basen. Blir det samma aminosyra?');
+    }
+    el.onchange = render;
+    el.querySelectorAll('button').forEach(
+      (b) =>
+        (b.onclick = () => {
+          inputs.forEach((v, i) => (v.value = b.dataset.do[i]));
+          render();
+        }),
+    );
+    render();
+  }
+  {
+    const el = lab('reglering');
+    add(
+      el,
+      row(
+        select('Vid DNA', ['Aktivator', 'Utan faktor', 'Hämmare']) +
+          select('Efter avskrift', ['Stabilt mRNA', 'Snabb nedbrytning']),
+      ) + '<div class="bio-reg"></div>',
+    );
+    const [factor, destroy] = el.querySelectorAll('select');
+    function render() {
+      const a = factor.selectedIndex,
+        n = [6, 3, 1][a],
+        m = destroy.selectedIndex ? Math.floor(n / 2) : n;
+      const drawing =
+        group(34, 68, 1, helix(292, 12)) +
+        (a !== 1 ? box(115, 37, 42, 27, a ? rose : gold, ink) : '') +
+        txt(184, 25, factor.value) +
+        txt(88, 110, 'mRNA') +
+        txt(265, 110, 'Protein') +
+        arrow(154, 154, 205, 154) +
+        rep(
+          n,
+          (i) =>
+            path(`M40 ${126 + i * 16}q22 -9 44 0t45 0`, i < m ? green : '#9fa9a4', 4) +
+            (i >= m ? line(70, 118 + i * 16, 90, 134 + i * 16, '#a13e39', 3) : ''),
+        ) +
+        rep(m, (i) =>
+          group(
+            230 + (i % 3) * 38,
+            139 + Math.floor(i / 3) * 40,
+            0.65,
+            balls([
+              [0, 0],
+              [20, 12],
+              [0, 20],
+            ]),
+          ),
+        );
+      el.querySelector('.bio-reg').innerHTML =
+        pic(drawing, 'Genuttryck') +
+        info(
+          `${n} RNA-kopior bildas. ${n - m} bryts ner innan de läses. ${m} finns kvar för translation. ${m ? 'Fler användbara kopior kan ge mer protein.' : 'I detta exempel hinner ingen kopia läsas.'}`,
+        ) +
+        '<p class="bio-legend">Räkneexempel med en kedja per kvarvarande kopia. I cellen kan samma mRNA läsas många gånger.</p>';
+    }
+    el.onchange = render;
+    render();
+  }
+  choose('epigenetik', ['Öppet', 'Metylerad promotor', 'Tätt packat'], (i) => {
+    let art =
+      hist(i === 2).split('<text')[0] +
+      txt(180, 205, 'DNA · A C G T C G A T') +
+      label('Histon', 61, 35, i === 2 ? 96 : 50, 87);
+    if (i === 1)
+      art +=
+        rep(3, (j) => circle(135 + j * 39, 84, 12, gold, ink) + txt(135 + j * 39, 89, 'M')) +
+        label('Metylgrupper', 198, 34, 210, 68);
+    else
+      art +=
+        box(158, i ? 24 : 56, 60, 44, sky, ink, 18) +
+        txt(188, i ? 51 : 83, 'Pol') +
+        label('Enzym', 264, 40, 222, i ? 45 : 68);
+    return (
+      pic(art, 'Tillgänglighet') +
+      info(
+        [
+          'I det öppna området kan RNA-polymeras och andra proteiner lättare komma åt DNA.',
+          'Gula M visar metylgrupper vid en promotor. Här minskar avskriften. Effekten beror på var markeringarna sitter.',
+          'I tätt packat kromatin blir det svårare för enzymet att nå genen. Kontrollera bokstäverna under bilden. De är likadana i alla tre fallen.',
+        ][i],
+      )
+    );
+  });
+  {
+    const el = lab('mutation'),
+      original = 'ATGGCTTTTTAA';
+    add(
+      el,
+      '<p>Utgå från den kodande DNA-strängen 5′–ATG GCT TTT TAA–3′. Starten ligger fast. Jämför först ett byte från T till C på plats 9.</p>' +
+        row(
+          select('Ändring', ['Substitution', 'Insertion', 'Deletion']) +
+            select('Plats', [4, 5, 6, 7, 8, 9, 10, 11, 12], 9) +
+            select('Bas', [...'ACGT'], 'C'),
+        ) +
+        '<div class="bio-mut"></div>' +
+        row(btn('Tyst byte', '0') + btn('Byt aminosyra', '1') + btn('Förskjutning', '2')),
+    );
+    const [type, pos, letter] = el.querySelectorAll('select');
+    const render = () => {
+      const i = +pos.value - 1,
+        v = type.selectedIndex,
+        b = letter.value;
+      letter.disabled = v === 2;
+      const s = original.slice(0, i) + (v === 2 ? '' : b) + original.slice(i + (v === 1 ? 0 : 1));
+      const chunks = (t) => t.match(/.{1,3}/g);
+      function output(t) {
+        let end = false,
+          seq = [];
+        const html = chunks(t)
+          .map((u, j) => {
+            let a = end ? 'Efter stopp' : u.length < 3 ? 'Ofullständigt' : read(u.replaceAll('T', 'U'));
+            if (!end && u.length === 3) seq.push(a);
+            if (a === 'Stopp') end = true;
+            return `<span class="${u === chunks(original)[j] ? '' : 'bio-chg'}">${u}<small>${a}</small></span>`;
+          })
+          .join('');
+        return { html: '<div class="bio-codons">' + html + '</div>', seq: seq.join(' '), end };
+      }
+      const old = output(original),
+        now = output(s);
+      el.querySelector('.bio-mut').innerHTML =
+        '<b>Före</b>' +
+        old.html +
+        '<b>Efter</b>' +
+        now.html +
+        '<div>mRNA efter ändringen · ' +
+        chunks(s.replaceAll('T', 'U')).join(' ') +
+        '</div>' +
+        info(
+          (v === 1
+            ? b + ' läggs till före plats ' + (i + 1) + '. '
+            : v === 2
+              ? 'Basen på plats ' + (i + 1) + ' tas bort. '
+              : '') +
+            (s === original
+              ? 'Samma bas valdes. Prova ett annat alternativ.'
+              : v
+                ? 'Läsramen förskjuts. Basernas nya grupper om tre syns ovan.'
+                : old.seq === now.seq
+                  ? 'Tyst byte. Samma aminosyror och samma stopp.'
+                  : now.seq.split(' ').length < 4
+                    ? 'Tidigt stopp. Kedjan blir kortare.'
+                    : !now.end
+                      ? 'Stoppkodonet har försvunnit.'
+                      : 'En annan aminosyra sätts in. Formen kan påverkas.') +
+            (!now.end
+              ? ' Inget stopp finns inom det visade utsnittet. Ribosomen kan fortsätta utanför bilden.'
+              : ''),
+        );
+    };
+    el.onchange = render;
+    el.querySelectorAll('button').forEach(
+      (e, j) =>
+        (e.onclick = () => {
+          type.selectedIndex = j === 2 ? 1 : 0;
+          pos.value = [9, 8, 4][j];
+          letter.value = ['C', 'A', 'G'][j];
+          render();
+        }),
+    );
+    render();
+  }
+  choose('kromosom', ['46,XX', 'Trisomi 21', 'Trisomi 18', 'Turner', 'Klinefelter'], (i) => {
+    const sex = ['XX', 'XX', 'XX', 'X', 'XXY'][i],
+      ids = [18, 21, 'Kön'],
+      counts = [i === 2 ? 3 : 2, i === 1 ? 3 : 2, sex.length];
+    return (
+      pic(
+        ids
+          .map(
+            (v, j) =>
+              txt(64 + j * 115, 35, j < 2 ? 'Nr ' + v : 'Kön') +
+              rep(counts[j], (p) =>
+                group(
+                  64 + j * 115 + (p - (counts[j] - 1) / 2) * 33,
+                  110,
+                  j === 2 && sex[p] === 'Y' ? 0.29 : j === 1 ? 0.37 : 0.46,
+                  chrom(p === 2 ? blue : purple),
+                ),
+              ) +
+              txt(64 + j * 115, 179, j < 2 ? counts[j] + ' st' : sex),
+          )
+          .join('') + txt(180, 214, 'Totalt ' + [46, 47, 47, 45, 47][i] + ' kromosomer'),
+        'Tre utvalda grupper',
+      ) +
+      info(
+        [
+          'En jämförelse med 46,XX. De övriga 20 autosomparen visas inte.',
+          'Downs syndrom. Här finns tre exemplar av kromosom 21.',
+          'Edwards syndrom. Här finns tre exemplar av kromosom 18.',
+          'Turners syndrom. I exemplet 45,X finns bara en könskromosom.',
+          'Klinefelters syndrom. I exemplet 47,XXY finns en extra X-kromosom.',
+        ][i],
+      )
+    );
+  });
+  const flowers = (list) =>
+    list
+      .map((v, j) => {
+        let x = ((j + 0.5) * 360) / list.length;
+        return group(x, 106, 1.15, flower(v !== 'bb')) + txt(x, 188, v, 18);
+      })
+      .join('');
+  steps('mendel', [
+    [
+      'P · Föräldragenerationen',
+      'En rent lila linje (BB) korsas med en vit (bb). Den första kan bara ge B och den andra bara b.',
+      flowers(['BB', 'bb']) + txt(180, 111, '×', 24),
+    ],
+    [
+      'F₁ · Första generationen',
+      'Alla får Bb och blir lila. Den recessiva allelen b finns kvar hos var och en.',
+      flowers(['Bb', 'Bb', 'Bb', 'Bb']),
+    ],
+    [
+      'F₂ · Andra generationen',
+      'Två Bb-plantor korsas. Figuren visar fyra lika sannolika utfall. Den vita färgen blir synlig igen när två b möts.',
+      flowers(['BB', 'Bb', 'Bb', 'bb']),
+    ],
+  ]);
+
+  {
+    const el = lab('kromosom');
+    add(
+      el,
+      '<details><summary>Se hur en kromosombit kan ändras</summary><p>Varje bokstav står för ett helt avsnitt med många baser. Jämför varje rad med den första.</p><div class="bio-struct"></div></details>',
+    );
+    const target = el.querySelector('.bio-struct');
+    target.innerHTML =
+      pic(
+        ['ABCD', 'ACD', 'ABBCD', 'ACBD', 'ABXY']
+          .map(
+            (str, i) =>
+              txt(
+                12,
+                34 + i * 42,
+                ['Ursprunglig', 'Deletion', 'Duplikation', 'Inversion', 'Translokation'][i],
+                14,
+                'start',
+              ) +
+              [...str]
+                .map(
+                  (v, j) =>
+                    box(
+                      131 + j * 39,
+                      13 + i * 42,
+                      36,
+                      31,
+                      { A: mint, B: gold, C: lav, D: sky }[v] || rose,
+                      ink,
+                      5,
+                    ) + txt(149 + j * 39, 34 + i * 42, v),
+                )
+                .join(''),
+          )
+          .join(''),
+        'Exempel på fyra strukturella förändringar',
+      ) +
+      '<p>Vid inversion har ordningen på B och C vänts. I sista raden har C och D bytt plats med X och Y från en annan kromosom.</p>';
+  }
+  function cross(di) {
+    const el = lab(di ? 'di' : 'mono'),
+      genotypes = ['BB', 'Bb', 'bb'],
+      opts = di ? ['SS', 'Ss', 'ss'].flatMap((s) => genotypes.map((b) => s + b)) : genotypes,
+      def = di ? 'SsBb' : 'Bb';
+    const gametes = (s) => (di ? [s[0] + s[2], s[0] + s[3], s[1] + s[2], s[1] + s[3]] : [...s]);
+    const merge = (a, b) => [...a].map((c, i) => [c, b[i]].sort().join('')).join('');
+    const names = di ? ['Kort, brun', 'Kort, vit', 'Lång, brun', 'Lång, vit'] : ['Lila', 'Vit'];
+    const phenotype = (s) => (di && !s.includes('S') ? 2 : 0) + (s.includes('B') ? 0 : 1);
+    add(
+      el,
+      row(
+        select('Förälder 1 ↓', opts, def) +
+          select('Förälder 2 →', opts, def) +
+          btn('Återställ', 'reset'),
+      ) +
+        '<div class="bio-legend">Välj en ruta. Kolumnen visar bidraget från förälder 1, raden från förälder 2. Upprepade bokstäver visar lika sannolika utfall.</div><div class="bio-duo"><div class="bio-matrix"></div><div><div class="bio-values"></div>' +
+        info('') +
+        '</div></div>',
+    );
+    const [p, q] = el.querySelectorAll('select'),
+      grid = el.querySelector('.bio-matrix'),
+      result = el.querySelector('.bio-values');
+    function render() {
+      const X = gametes(p.value),
+        Y = gametes(q.value),
+        n = X.length;
+      const counts = names.map(() => 0),
+        types = {};
+      grid.style.setProperty('--n', n + 1);
+      grid.innerHTML =
+        '<span>×</span>' +
+        X.map((c) => '<span>' + c + '</span>').join('') +
+        Y.map(
+          (y, r) =>
+            '<span>' +
+            y +
+            '</span>' +
+            X.map((x, c) => {
+              let s = merge(x, y),
+                v = phenotype(s);
+              counts[v]++;
+              types[s] = (types[s] || 0) + 1;
+              let art = di ? group(54, 34, 1, beast(v < 2, !(v % 2))) : group(43, 31, 0.91, flower(!v));
+              return `<button type="button" class="secondary" aria-label="Rad ${r + 1}, kolumn ${c + 1}, ${s}, ${names[v]}"><svg viewBox="0 0 86 69" aria-hidden="true">${art}</svg>${s}</button>`;
+            }).join(''),
+        ).join('');
+      result.innerHTML =
+        '<b>Fenotyper</b>' +
+        names
+          .map(
+            (t, i) =>
+              `<div>${t} · ${counts[i]}/${n * n} (${((100 * counts[i]) / n / n).toLocaleString('sv-SE')} %)</div>`,
+          )
+          .join('') +
+        '<p><b>Genotyper</b><br>' +
+        Object.entries(types)
+          .map(([k, v]) => k + ' × ' + v)
+          .join(' · ') +
+        '</p>';
+      const buttons = grid.querySelectorAll('button');
+      buttons.forEach(
+        (b, j) =>
+          (b.onclick = () => {
+            buttons.forEach((t) => t.setAttribute('aria-pressed', t === b));
+            const x = X[j % n],
+              y = Y[Math.floor(j / n)],
+              s = merge(x, y);
+            el.querySelector('.bio-info').innerHTML =
+              `<b>${x} + ${y} → ${s}</b><br>${di ? 'Svans ' + x[0] + ' + ' + y[0] + ' ger ' + s.slice(0, 2) + '. Päls ' + x[1] + ' + ' + y[1] + ' ger ' + s.slice(2) + '. ' : ''}${names[phenotype(s)]}${di ? ' · ' : ' blomma · '}${types[s]} av ${n * n} rutor har exakt genotypen ${s}.`;
+          }),
+      );
+      buttons[buttons.length - 1].click();
+    }
+    el.onchange = render;
+    el.querySelector('[data-do=reset]').onclick = () => {
+      p.value = q.value = def;
+      render();
+    };
+    render();
+  }
+  cross(false);
+  cross(true);
+  const filter = $('#bio-filter'),
+    quiz = $('#bio-game');
+  D.chapters.forEach((c, i) => filter.add(new Option(i + 1 + '. ' + c.title, c.id)));
+  let pool, missed, idx;
+  function start(list) {
+    pool = shuffle(list || D.quiz.filter((q) => !filter.value || q.id === filter.value));
+    idx = 0;
+    missed = [];
+    ask();
+  }
+  function ask() {
+    const q = pool[idx];
+    if (!q) {
+      quiz.innerHTML =
+        `<h2>${pool.length - missed.length} av ${pool.length} rätt</h2>` +
+        (missed.length
+          ? '<p>Repetera de här frågorna eller gå tillbaka till förklaringen i avsnittet.</p>' +
+            missed.map((t) => `<p><a href="#${t.id}">${t.q} →</a></p>`).join('') +
+            btn('Öva på missarna', 'repeat', false)
+          : '<p>Alla rätt! Välj ett nytt avsnitt eller blanda frågorna igen.</p>') +
+        '<p><a href="#bio-home">Till tankekartan →</a></p>';
+      if (missed.length) quiz.querySelector('button').onclick = () => start(missed);
+      return;
+    }
+    quiz.innerHTML = `<div class="bio-score"><b>Fråga ${idx + 1} av ${pool.length}</b><span>${idx - missed.length} rätt hittills</span></div><h3>${q.q}</h3><div class="quizoptions">${shuffle(
+      [0, 1, 2],
+    )
+      .map((i) => btn(q.options[i], i, false))
+      .join('')}</div><div class="bio-result"></div>`;
+    const buttons = quiz.querySelectorAll('button');
+    buttons.forEach(
+      (b) =>
+        (b.onclick = () => {
+          const ok = b.dataset.do === '0';
+          if (!ok) missed.push(q);
+          buttons.forEach((t) => {
+            t.disabled = true;
+            if (t.dataset.do === '0') t.className = 'right';
+            else if (t === b) t.className = 'wrong';
+          });
+          quiz.querySelector('.bio-result').innerHTML =
+            info('<b>' + (ok ? 'Rätt!' : 'Rätt svar är ' + q.options[0] + '.') + '</b> ' + q.why) +
+            row(
+              btn(idx === pool.length - 1 ? 'Se resultat' : 'Nästa fråga →', 'next', false) +
+                `<a href="#${q.id}">Läs förklaringen</a>`,
+            );
+          quiz.querySelector('[data-do=next]').onclick = () => {
+            idx++;
+            ask();
+            quiz.querySelector('button:not(:disabled)')?.focus();
+          };
+        }),
+    );
+  }
+  filter.onchange = () => start();
+  $('#bio-new').onclick = () => start();
+  $$('[data-bio-filter]').forEach(
+    (a) =>
+      (a.onclick = () => {
+        filter.value = a.dataset.bioFilter;
+        start();
+      }),
+  );
+  $$('a[href="#bio-quiz"]:not([data-bio-filter])').forEach(
+    (a) =>
+      (a.onclick = () => {
+        filter.value = '';
+        start();
+      }),
+  );
+  function resume() {
+    const first = D.chapters.find((c) => !$('[data-complete="' + c.id + '"]').checked);
+    const a = $('#bio-continue');
+    a.href = first ? '#' + first.id : '#bio-quiz';
+    a.textContent = !first
+      ? 'Repetera med quiz →'
+      : first.id === 'bio-cell'
+        ? 'Börja med cellen →'
+        : 'Fortsätt med ' + first.title + ' →';
+  }
+  $$('.bio-page [data-complete]').forEach((c) => c.addEventListener('change', resume));
+  resume();
+  start();
+})();
+
+</script>
+</template>
+</html>

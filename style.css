@@ -1753,3 +1753,23 @@ body.portal-mode.dark #portal .subjectcard :is(.eyebrow, .subjectmeta strong) {
     display: block;
   }
 }
+
+/* Biologi och plats för fyra ämnen */
+#portal .subjectgrid {grid-template-columns: repeat(2,minmax(0,1fr))}
+@media(max-width:600px){#portal .subjectgrid{grid-template-columns: minmax(0,1fr)}}
+.biocard{--subject:#76b948}
+body:not(.dark) .biocard :is(.eyebrow,.subjecticon .phdiagram){color:#427323}
+body.portal-mode.dark #portal .biocard{--subject:#b8e889}
+body.biology:not(.dark){
+  --ink:#1c342c;--muted:#506654;--nav:#203f32;--navtext:#e1f4d8;
+  --bg:#f4f8ef;--soft:#e6f4d7;--accent:#386824;--line:#d5e3cd;
+}
+body.biology.dark{
+  --ink:#f0f7e9;--muted:#bed1b7;--nav:#10251c;--navtext:#e0f0d7;
+  --paper:#20372a;--bg:#14261d;--soft:#304b33;--accent:#beed91;--line:#426149;
+}
+body.biology .brandmark,body.biology .progress i{background:#c0ed90;color:#183522}
+body.biology .navlink.active{box-shadow:inset 3px 0 #c0ed90}
+body.biology :is(.navgroup,.num,.brand small){color:#c3dfb2}
+body.biology:not(.dark) .hero{background:linear-gradient(112deg,#fff 20%,#e6f7ce)}
+body.biology .navlink{font-size:13px}

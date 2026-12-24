@@ -275,6 +275,14 @@
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }
 
+  // Klick på logotypen ska även gå högst upp när startsidan redan visas.
+  $('.brand').addEventListener('click', (event) => {
+    if (location.hash === '#portal' && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+      event.preventDefault();
+      route();
+    }
+  });
+
   function bindSearch() {
     const entries = [
       ...topics.flatMap((t) => t.data.maps || []),
